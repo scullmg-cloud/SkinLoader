@@ -6,6 +6,8 @@ It covers 58 guns from the base game, Shattered Space and Terran Armada, with ro
 
 Paint Locker began as "Skin Loader", so the files, folders, guide and this repository still use that name. They are the same mod.
 
+**Download:** [Nexus Mods](https://www.nexusmods.com/starfield/mods/19232) or [GitHub releases](https://github.com/scullmg-cloud/SkinLoader/releases/latest)
+
 **Making a pack?** See [docs/PACK_LAYOUT.md](docs/PACK_LAYOUT.md).
 
 ## Requirements
