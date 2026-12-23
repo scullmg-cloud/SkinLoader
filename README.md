@@ -1,8 +1,10 @@
-# Skin Loader
+# Paint Locker - Weapon Skin Loader
 
 An SFSE plugin that adds weapon skins to Starfield's weapon workbench from drop-in packs. A pack is just textures and a small text file: no .esm, no .mat files and no archive.
 
 It covers 58 guns from the base game, Shattered Space and Terran Armada, with room for 20 skins on each. It changes no existing record.
+
+Paint Locker began as "Skin Loader", so the files, folders, guide and this repository still use that name. They are the same mod.
 
 **Making a pack?** See [docs/PACK_LAYOUT.md](docs/PACK_LAYOUT.md).
 
