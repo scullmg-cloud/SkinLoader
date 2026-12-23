@@ -1,0 +1,58 @@
+# UrbanEagle: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B43
+UrbanEagle_Mod_BarrelInside_Long:0 | ar99_barrel
+UrbanEagle_Mod_BarrelInside_Standard:0 | ar99_barrel
+MASTER_Extra01_Bolt_Front1:0 | decals
+MASTER_Grip_Pistol1:0 | decals
+MASTER_Grip_Pistol2:0 | decals
+MASTER_Grip_Top1:0 | decals
+UrbanEagle_UNIQUE_Barrel_Main1:0 | decals
+UrbanEagle_UNIQUE_Barrel_Slide1:0 | decals
+MASTER_Extra01_Bolt:0 | extea01
+MASTER_Extra01_Bolt_Carrier:0 | extea01
+MASTER_Extra01_Bolt_Front:0 | extea01
+MASTER_Grip_Pistol:0 | grip
+MASTER_Grip_Slide_Release:0 | grip
+MASTER_Grip_Spring:0 | grip
+MASTER_Grip_Top:0 | grip
+MASTER_Grip_Trigger:0 | grip
+MASTER_Grip_Trigger_Guard:0 | grip
+UrbanEagle_Mod_ShortScope:0 | m1919_scope_zoom
+MASTER_Receiver_Counter_Small_Base:0 | receiver
+MASTER_Receiver_Counter_Small_Glass:0 | receiver
+MASTER_Receiver_Rail_Top001:0 | receiver
+MASTER_Receiver_Rail_Top:0 | receiver
+UrbanEagle_Mod_Laser:0 | sidestar_mod_laser
+UrbanEagle_Mod_LaserRecon:0 | sidestar_mod_laserrecon
+SideStar_Mod_ReflexSight :0 | sidestar_mod_reflexsight
+SideStar_Mod_Suppressor:0 | sidestar_muzzle_mods
+UrbanEagle_Mod_Compensator:0 | sidestar_muzzle_mods
+UrbanEagle_Mod_Barrel_Long:0 | sidestar_receiver
+Master_Sight_Chargi_Iron_Back_Top:0 | sight
+Master_Sight_Iron_Back_Base:0 | sight
+Master_Sight_Iron_Back_Knobs:0 | sight
+UrbanEagle_Mod_IronSight:0 | urbaneagle_barrel
+UrbanEagle_UNIQUE_Barrel_Gas_Knob:0 | urbaneagle_barrel
+UrbanEagle_UNIQUE_Barrel_Grip:0 | urbaneagle_barrel
+UrbanEagle_UNIQUE_Barrel_Iron_Knob:0 | urbaneagle_barrel
+UrbanEagle_UNIQUE_Barrel_Main:0 | urbaneagle_barrel
+UrbanEagle_UNIQUE_Barrel_Piston:0 | urbaneagle_barrel
+UrbanEagle_UNIQUE_Barrel_Slide:0 | urbaneagle_barrel
+UrbanEagle_Mod_Grip_Speed:0 | urbaneagle_grips
+UrbanEagle_Mod_Grip_Tactical:0 | urbaneagle_grips
+UrbanEagle_Magazine:0 | urbaneagle_magazine
+UrbanEagle_Mod_Barrel_Standard:0 | urbaneagle_magazine
+UrbanEagle_UNIQUE_Ammo_A:0 | urbaneagle_magazine
+UrbanEagle_UNIQUE_Magazine_Follower:0 | urbaneagle_magazine
+UrbanEagle_Mod_Magazine_Medium_Ammo:0 | urbaneagle_magazine_mods
+UrbanEagle_Mod_Magazine_Medium_Base:0 | urbaneagle_magazine_mods
+UrbanEagle_Mod_Magazine_Medium_Follower:0 | urbaneagle_magazine_mods
+UrbanEagle_Mod_Magazine_Tactical_Ammo:0 | urbaneagle_magazine_mods
+UrbanEagle_Mod_Magazine_Tactical_Base:0 | urbaneagle_magazine_mods
+UrbanEagle_Mod_Magazine_Tactical_Follower:0 | urbaneagle_magazine_mods
+UrbanEagle_Mod_MuzzleBrake:0 | urbaneagle_muzzles
+UrbanEagle_Mod_Suppressor:0 | urbaneagle_muzzles

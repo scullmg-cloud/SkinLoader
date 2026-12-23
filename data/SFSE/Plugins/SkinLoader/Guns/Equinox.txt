@@ -1,0 +1,28 @@
+# Equinox: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B12
+Pirate_PowerAmp:0 | equinox_amp
+LaserRifle_Barrel_Low:0 | equinox_barrel
+R_LaserRifle_Compressor_Low:0 | equinox_barrel
+R_LaserRifle_Mag_Low:0 | equinox_battery
+PLR_FrontCover:0 | equinox_cover
+Cover_Decals:0 | equinox_decals
+Laserrifle_Barrel_Decals:0 | equinox_decals
+LaserRifle_Battery_Decals:0 | equinox_decals
+LaserRifle_Receiver_Decals001:0 | equinox_decals
+LaserRifle_Receiver_Decals:0 | equinox_decals
+FuseBox:0 | equinox_fuse
+Fuse_Decals:0 | equinox_fuse_decals
+Battery_Latch:0 | equinox_receiver
+LaserRifle_Trigger:0 | equinox_receiver
+Pirate_LaserRifle_Receiver:0 | equinox_receiver
+LaserRifle_ReflexSight:0 | equinox_reflex_sight
+Equinox_Scope1:1 | equinox_scope1
+Scope_Rail:0 | equinox_scoperail
+Equinox_Scope2:1 | equionox_scope2
+Bullpup_LightLaser_Low:0 | grendel_lightlaser
+Scope_Decals003:0 | grendel_scopedecals
+Scope_Decals004:0 | grendel_scopedecals

@@ -1,0 +1,14 @@
+# ArcWelder: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B02
+ArcWelder_Mag:0 | arcwelder_canister
+ArcWelder_Canister_Decals:0 | arcwelder_decals
+ArcWelder_Main_Decals:0 | arcwelder_decals
+ArcWelder_Receiver:1 | arcwelder_grip
+ArcWelder_Receiver:0 | arcwelder_main
+ArcWelder_Release:0 | arcwelder_main
+ArcWelder_Trigger:0 | arcwelder_main
+ArcWelder_LightLaser_LaserSight:0 | arcwelder_mod_lasersight

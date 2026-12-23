@@ -1,0 +1,31 @@
+# BigBang: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B05
+Barrel:0 | bigbang_barrel
+Barrel_Bits:0 | bigbang_barrel
+BigBang_Muzzle_Standard:0 | bigbang_barrel
+BigBang_Decals:0 | bigbang_decals
+BigBang_Decals_ParticleFuse:0 | bigbang_decals
+BigBang_Laser_Decals:0 | bigbang_decals
+BigBang_ReflexSight_Decals:0 | bigbang_decals
+BigBang_TacticalStock_Decals:0 | bigbang_decals
+BigBang_Lid:0 | bigbang_lid
+BigBang_Mag:0 | bigbang_lid
+BigBang_Tray:0 | bigbang_lid
+BigBang_LongBarrel:0 | bigbang_mod_barrellong
+BigBang_ShortBarrel:0 | bigbang_mod_barrelshort
+BigBang_DoubleMuzzle:0 | bigbang_mod_doublenozzle
+BigBang_Laser:0 | bigbang_mod_laser
+BigBang_RangeMuzzle:0 | bigbang_mod_rangenozzle
+BigBang_ReflexSight:0 | bigbang_mod_reflexsight
+BigBang_TacticalStock:0 | bigbang_mod_tacticalstock
+BigBang_Body:0 | bigbang_receiver
+BigBang_Button:0 | bigbang_receiver
+BigBang_Latch:0 | bigbang_receiver
+BigBang_NullBarrel:0 | bigbang_receiver
+BigBang_Selector:0 | bigbang_stock
+BigBang_Trigger:0 | bigbang_stock
+Stock:0 | bigbang_stock

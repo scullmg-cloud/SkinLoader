@@ -1,0 +1,33 @@
+# Cathode: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_T05
+Cathode_BarrelStandard:0 | cathode_barrelstandard
+Cathode_LongBarrel:0 | cathode_barrelstandard
+Cathode_LongBarrel_Decals:0 | cathode_decals
+Cathode_Magazine_Decals:0 | cathode_decals
+FocalLens_Decals:0 | cathode_decals
+FocusNozzle_decals:0 | cathode_decals
+receiver_decals001:0 | cathode_decals
+Reflex_decals:0 | cathode_decals
+stealthlaser_decals:0 | cathode_decals
+ErgonomicGrip_Skin:0 | cathode_ergonomicgrip
+Cathode_FocalLens:0 | cathode_focallens
+Cathode_stealthlaser_screws:0 | cathode_focallens
+Cathode_FocusNozzle:0 | cathode_focusnozzle
+Cathode_ErgonomicGrip:0 | cathode_grip
+Cathode_Grip:0 | cathode_grip
+Cathode_TacticalGrip:0 | cathode_grip
+Cathode_trigger:0 | cathode_grip
+TacticalGrip_Screws:0 | cathode_grip
+Cathode_LaserSight:0 | cathode_lasersight
+Cathode_LongBarrel2:0 | cathode_longbarrel
+Cathode_Magazine:0 | cathode_magazine
+Cathode_LongBarrel_Screws:0 | cathode_receiver
+Cathode_Receiver:0 | cathode_receiver
+Cathode_ReflexSight:0 | cathode_reflexsight
+Cathode_StealthLaser:0 | cathode_stealthlasers
+TacticalGrip:0 | cathode_tacticalgrip
+Solstice_Amp:0 | solstice_amp

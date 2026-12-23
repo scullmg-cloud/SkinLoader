@@ -1,0 +1,58 @@
+# Razorback: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B34
+Razorback_MagCartridge_1:0 | ammo
+Razorback_MagCartridge_2:0 | ammo
+Razorback_MagCartridge_3:0 | ammo
+Razorback_MagCartridge_4:0 | ammo
+Razorback_MagCartridge_5:0 | ammo
+Razorback_MagCartridge_6:0 | ammo
+Line006:0 | cylinder
+Line008:0 | cylinder
+Line010:0 | cylinder
+Line012:0 | cylinder
+Line014:0 | cylinder
+Line016:0 | cylinder
+Razorback_Latch_11:0 | cylinder
+Razorback_Latch_1:0 | cylinder
+Razorback_Latch_3:0 | cylinder
+Razorback_Latch_5:0 | cylinder
+Razorback_Latch_7:0 | cylinder
+Razorback_Latch_9:0 | cylinder
+Razorback_Magazine:0 | cylinder
+Razorback_Magazine_2:0 | cylinder
+Razorback_Magazine_3:0 | cylinder
+Razorback_Magazine_4:0 | cylinder
+Razorback_Magazine_5:0 | cylinder
+Razorback_Magazine_6:0 | cylinder
+Razorback_Magazine_7:0 | cylinder
+Barrel_L1_Decals:0 | decals
+Decals_Barrel_Release_R1:0 | decals
+Decals_Cartridge_L_04:0 | decals
+Decals_Grip_R1:0 | decals
+Grip:1 | grips
+Compensator:0 | mods_compensator
+GripTactical:0 | mods_grip
+Lasersight01:0 | mods_lasersight
+Lasersight02:0 | mods_lasersight
+Lasersight03:0 | mods_lasersight
+LongScope:0 | mods_longscope
+MuzzleBreak:0 | mods_muzzlebreak
+ReconScope:0 | mods_reconscope
+ReflexSight:0 | mods_reflexsight
+ShortBarrel:0 | mods_shortbarrel
+Supressor:0 | mods_supressor
+Mods_Weight:0 | mods_weight
+Razorback_LongBarrel:0 | razorback_barrel
+Razorback_Barrel_Latch:0 | razorback_receiver
+Razorback_Body:0 | razorback_receiver
+Razorback_Drive_Shaft:0 | razorback_receiver
+Razorback_Selector_Switch:0 | razorback_receiver
+Razorback_Slide:0 | razorback_receiver
+Razorback_Slide_Lock_1:0 | razorback_receiver
+Razorback_Slide_Lock_2:1 | razorback_receiver
+Razorback_Trigger:0 | razorback_receiver
+Razorback_Sights_L:0 | razorback_sights

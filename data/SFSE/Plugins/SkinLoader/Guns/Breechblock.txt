@@ -1,0 +1,28 @@
+# Breechblock: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_T04
+Breechblock_Barrel:0 | breechblock_barrel
+Breechblock_Barrel_Heavy:0 | breechblock_barrel
+Breechblock_Barrel_Explosive:0 | breechblock_barrel_explosive
+Breechblock_Barrel_Incendiary:0 | breechblock_barrel_incendiary
+Decals_Barrel:0 | breechblock_decals
+Decals_Receiver:0 | breechblock_decals
+Decals_Receiver_02:0 | breechblock_decals
+Mag_Decals:0 | breechblock_decals
+Breechblock_Grip:0 | breechblock_grip
+Breechblock_Grip_trigger:0 | breechblock_grip
+Breechblock_Mods_Grip_Tactical:0 | breechblock_grip
+Breechblock_Mag:0 | breechblock_mag
+Breechblock_Mag_handle:0 | breechblock_mag
+Barrel_LP:0 | breechblock_mods
+Breechblock_Mod_Laser:0 | breechblock_mods
+Breechblock_Mods_Grip_Tactical:1 | breechblock_mods_grip
+Breechblock_Receiver_01:0 | breechblock_receiver_1
+Breechblock_Receiver_02:0 | breechblock_receiver_2
+Breechblock_Receiver_02_MagLever01:0 | breechblock_receiver_2
+Breechblock_Receiver_02_MagLever02:0 | breechblock_receiver_2
+Breechblock_Receiver_02_MagLever03:0 | breechblock_receiver_2
+Breechblock_Receiver_02_MagLever04:0 | breechblock_receiver_2

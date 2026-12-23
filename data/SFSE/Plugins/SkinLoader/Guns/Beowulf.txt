@@ -1,0 +1,50 @@
+# Beowulf: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B04
+w:0 | beowulf_barrel
+Beowulf_Barrel_Long:1 | beowulf_barrellong
+Beowulf_Barrel_Short001:1 | beowulf_barrelshort
+Beowulf_Barrel_Short:1 | beowulf_barrelshort
+Barrel_Decals:0 | beowulf_decals
+Beowulf_Decals:0 | beowulf_decals
+Foregrip_Decals001:0 | beowulf_decals
+Mag_Cover_Decals:0 | beowulf_decals
+MagWell_Decals:0 | beowulf_decals
+Beowulf_Foregrip:0 | beowulf_foregrip
+Beowulf_GripStandard:0 | beowulf_grip
+Beowulf_GripTactical:0 | beowulf_griptactical
+Beowulf_LightLaser:1 | beowulf_laser_foregrip
+Mag_Cover:0 | beowulf_magcover
+Beowulf_Muzzle:0 | beowulf_muzzle
+Beowulf_MuzzleBrake:1 | beowulf_muzzlebrake
+Beowulf:0 | beowulf_receiver
+Beowulf_Cover:0 | beowulf_receiver
+Beowulf_Magwell:0 | beowulf_receiver
+Beowulf_Safety:0 | beowulf_receiver
+Beowulf_Slide:0 | beowulf_receiver
+Beowulf_Trigger:0 | beowulf_receiver
+New_object186:0 | beowulf_receiver
+New_object198:0 | beowulf_receiver
+New_object238:0 | beowulf_receiver
+New_object23:0 | beowulf_receiver
+New_object24:0 | beowulf_receiver
+New_Object265:0 | beowulf_receiver
+New_object311:0 | beowulf_receiver
+New_object352:0 | beowulf_receiver
+New_object39:0 | beowulf_receiver
+Beowulf_Reflex:1 | beowulf_reflexsight
+Beowulf_Scope:1 | beowulf_scope_1
+Beowulf_Scope_2:1 | beowulf_scope_2
+Beowulf_SightsIron:0 | beowulf_sights
+Beowulf_SightsIron_Front:0 | beowulf_sights
+Beowulf_Suppressor:1 | beowulf_suppressor
+Bullpup_Mag_Decals:0 | grendel_decals
+Beowulf_Mag:0 | grendel_mag
+Scope_Decals001:0 | grendel_scopedecals
+Scope_Decals002:0 | grendel_scopedecals
+Tritium_1:0 | grendel_tritium
+Tritium_2:0 | grendel_tritium
+Tritium_3:0 | grendel_tritium

@@ -1,0 +1,23 @@
+# RussianHuntingRifle: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B38
+RussianHuntingRifle_Body:2 | russianhuntingrifle_barrel
+RussianHuntingRifle_Decals:0 | russianhuntingrifle_decals
+RussianRifle_Scope_Decals:0 | russianhuntingrifle_decals
+RussianHuntingRifle_Body:3 | russianhuntingrifle_flashlight
+RussianHuntingRifle_Magazine_Short:0 | russianhuntingrifle_magazine
+RussianHuntingRifle_Magazine_Standard:0 | russianhuntingrifle_magazine
+RussianRifle_Empty_Bullet:0 | russianhuntingrifle_magazine
+RussianHuntingRifle_Body:0 | russianhuntingrifle_receiver
+RussianRifle_Bolt:0 | russianhuntingrifle_receiver
+RussianRifle_Bolt_Carrier:0 | russianhuntingrifle_receiver
+RussianRifle_Release_Button:0 | russianhuntingrifle_receiver
+RussianRifle_Safety_Switch:0 | russianhuntingrifle_receiver
+RussianRifle_Selector:0 | russianhuntingrifle_receiver
+RussianRifle_Striker:0 | russianhuntingrifle_receiver
+RussianRifle_Trigger:0 | russianhuntingrifle_receiver
+RussianRifle_Scope:0 | russianhuntingrifle_scope
+RussianHuntingRifle_Body:1 | russianhuntingrifle_stock

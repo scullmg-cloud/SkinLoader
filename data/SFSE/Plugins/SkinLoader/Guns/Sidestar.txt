@@ -1,0 +1,44 @@
+# Sidestar: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B40
+MASTER_Grip_Spring:0 | grip
+MASTER_Grip_Trigger:0 | grip
+MASTER_Grip_Trigger_Guard:0 | grip
+SideStar_Body:0 | grip
+SideStar_Mod_Muzzlebreak_LP 001:0 | muzzlebreak
+MASTER_Receiver_Counter_Small_Base:0 | receiver
+MASTER_Receiver_Counter_Small_Glass:0 | receiver
+MASTER_Receiver_Rail_Top:0 | receiver
+SideStar_Mod_Grip_Speed:0 | sidestar_grip_mods
+SideStar_Mod_Grip_Tactical:0 | sidestar_grip_mods
+Ammo001:0 | sidestar_magazine
+SideStar_Ammo001:0 | sidestar_magazine
+SideStar_Ammo002:0 | sidestar_magazine
+SideStar_Magazine:0 | sidestar_magazine
+SideStar_UNIQUE_Magazine_Follower001:0 | sidestar_magazine
+SideStar_Mod_Magazine_Drum:0 | sidestar_magazine_drum
+SideStar_Mod_Magazine_Medium_Base:0 | sidestar_magazine_mods
+SideStar_Mod_Magazine_Medium_Follower:0 | sidestar_magazine_mods
+SideStar_Mod_Magazine_Tactical_Base:0 | sidestar_magazine_mods
+SideStar_Mod_Magazine_Tactical_Follower:0 | sidestar_magazine_mods
+SideStar_Mod_Laser:0 | sidestar_mod_laser
+SideStar_Mod_LaserRecon:0 | sidestar_mod_laserrecon
+SideStar_Mod_ReflexSight :0 | sidestar_mod_reflexsight
+SideStar_Mod_Compensator:0 | sidestar_muzzle_mods
+SideStar_Mod_Suppressor:0 | sidestar_muzzle_mods
+SideStar_Barrel:0 | sidestar_receiver
+SideStar_Barrel_Long:0 | sidestar_receiver
+SideStar_UNIQUE_Back_IronL001:0 | sidestar_receiver
+SideStar_UNIQUE_Gas_Piston001:0 | sidestar_receiver
+SideStar_UNIQUE_Receiver001:0 | sidestar_receiver
+SideStar_UNIQUE_Slide001:0 | sidestar_receiver
+Decal1:0 | sidestardecals
+decals3:0 | sidestardecals
+Decals4:0 | sidestardecals
+Decals5:0 | sidestardecals
+Decals_Ammo001:0 | sidestardecals
+Decals_Ammo002:0 | sidestardecals
+Decals_Ammo:0 | sidestardecals

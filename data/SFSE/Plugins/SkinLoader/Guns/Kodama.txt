@@ -1,0 +1,51 @@
+# Kodama: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B17
+Kodama_Compensator:1 | compensator
+Kodama_MagDrum:0 | drummag
+Kodama_MuzzleBrake:0 | grendel_barrel
+Barrel:0 | kodama_barrel
+Decals_Bolt:0 | kodama_decals
+Decals_Kodama:0 | kodama_decals
+Decals_Mag44:0 | kodama_decals
+Decals_Mag66:0 | kodama_decals
+Decals_Mag:0 | kodama_decals
+Decals_Slide:0 | kodama_decals
+Flachettes1:0 | kodama_decals
+Kodama_Grip:0 | kodama_grip
+Kodama_Mag:0 | kodama_magstandard
+Kodama_Body:0 | kodama_receiver
+Kodama_ChargingHandle:0 | kodama_receiver
+Kodama_ChargingHandleBar:0 | kodama_receiver
+Kodama_Frame_Bar_Pin:0 | kodama_receiver
+Kodama_Mag_Clamp:0 | kodama_receiver
+Kodama_Safety:0 | kodama_receiver
+Kodama_Selector_Indicator:0 | kodama_receiver
+Kodama_SelectorSwitch:0 | kodama_receiver
+Kodama_Sights_Front:0 | kodama_receiver
+Kodama_SlideCover:0 | kodama_receiver
+Kodama_SlingSwivelFrontLeft:0 | kodama_receiver
+Kodama_SlingSwivelFrontRight:1 | kodama_receiver
+Kodama_Spring:1 | kodama_receiver
+Kodama_Trigger:0 | kodama_receiver
+Object001:0 | kodama_receiver
+Kodama_Stock_Swivel001:0 | kodama_stock
+StockConnector:0 | kodama_stock
+StockPin:0 | kodama_stock
+Flachettes3:0 | kokdama_flachette
+Flachettes4:0 | kokdama_flachette
+Kodama_Flachette_Cart1:0 | kokdama_flachette
+Kodama_Flachette_Cart3:0 | kokdama_flachette
+Kodama_Flachette_Cart4:0 | kokdama_flachette
+Kodama_Laser:1 | lasersight
+Kodama_MagLarge:0 | magextended
+Kodama_ReflexSight:1 | reflexsight
+Kodama_Suppressor:1 | supressor
+Kodama_TacGrip:1 | tacgrip
+Kodama_TacGripFoldingStock:1 | tacgrip
+Kodama_TacGripTacticalStock:1 | tacgrip
+Kodama_TacStock:1 | tacstock
+Kodama_TacStockBase:1 | tacstock

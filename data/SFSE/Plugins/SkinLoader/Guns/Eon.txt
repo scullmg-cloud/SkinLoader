@@ -1,0 +1,33 @@
+# Eon: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B11
+R_Stinger_Battery:0 | eon_battery
+Stinger_Comp:0 | eon_compensator
+R_Stinger_Slide:0 | eon_cover
+R_Stinger_SlidePivots:0 | eon_cover
+Decals_Battery:0 | eon_decals
+Decals_Light_Laser:0 | eon_decals
+Decals_Mag_Box:0 | eon_decals
+Decals_Pistol:0 | eon_decals
+Decals_Slide:0 | eon_decals
+Decals_Suppressor:0 | eon_decals
+Mag_Decals:0 | eon_decals
+Object001:0 | eon_decals
+Stinger_LightLaser:0 | eon_lightlaser
+R_Stinger_Mag:0 | eon_mag
+Stinger_BoxMag:0 | eon_mag_box
+Stinger_LongMag:0 | eon_mag_long
+R_Stinger_GasVentLeft:0 | eon_receiver
+R_Stinger_GasVentRight:0 | eon_receiver
+R_Stinger_Trigger:0 | eon_receiver
+Sights_Iron:0 | eon_receiver
+Stinger:0 | eon_receiver
+Stinger_Reflex:0 | eon_reflexsight
+Stinger_Suppressor:0 | eon_suppressor
+Tritium_Front:0 | eon_tritium
+Tritium_Rear:0 | eon_tritium
+Tritium_Rear_Lower:0 | eon_tritium
+Eon_MuzzleBrake:0 | grendel_barrel

@@ -1,0 +1,53 @@
+# MagShot: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B24
+Magshot_Barrel_Long_InnerBarrel:0 | magpulse_barrel
+Magshot_Barrel_MagneticRails_InnerBarrel001:0 | magpulse_barrel
+Shot_Shell01_InnerBarrel:0 | magpulse_barrel
+Shot_Shell_InnerBarrel:0 | magpulse_barrel
+Magshot_Body_Decal01:1 | magpulse_decals
+Magshot_Decals:3 | magpulse_decals
+Magshot_Magazine_Decal01:3 | magpulse_decals
+Shot_Shell01_Decals01:1 | magpulse_decals
+Shot_Shell01_Decals02:1 | magpulse_decals
+Shotshell_Decals01:1 | magpulse_decals
+Magshot_Barrel_Standard:0 | magshot
+MagShot_Body:0 | magshot
+Shot_FrontRail:0 | magshot
+Shot_HousingMag:0 | magshot
+Shot_Magazine01:0 | magshot
+Shot_Magazine02:0 | magshot
+Shot_Pulley01:0 | magshot
+Shot_Pulley02:0 | magshot
+Shot_Pulley03:0 | magshot
+Shot_Shell01:0 | magshot
+Shot_Shell:0 | magshot
+Shot_Trigger:0 | magshot
+Shot_HousingMag:1 | magshot_cartridge
+Shot_Latch_1:1 | magshot_cartridge
+Shot_Latch_2:1 | magshot_cartridge
+Shot_Magazine01:1 | magshot_cartridge
+Shot_Magazine02:1 | magshot_cartridge
+Shot_Magazine:1 | magshot_cartridge
+Shot_Shell01:1 | magshot_cartridge
+Magshot_Barrel_Long_Decals:2 | magshot_decals
+Magshot_Barrel_MagneticRails_Decals:2 | magshot_decals
+MagShot_Body:2 | magshot_decals
+Magshot_Decals:2 | magshot_decals
+Magshot_Magazine_Decal01:2 | magshot_decals
+Magshot_Muzzle_Compensator_Decals:2 | magshot_decals
+Magshot_Muzzle_MuzzleBrake_Decals:2 | magshot_decals
+Magshot_Muzzle_ShockChargeBand_Decals:2 | magshot_decals
+Shot_Latch_1:2 | magshot_decals
+Shot_Latch_2:2 | magshot_decals
+Shot_Magazine02:2 | magshot_decals
+Shot_Shell01:2 | magshot_decals
+Shot_Shell:2 | magshot_decals
+Magshot_Barrel_Long:0 | magshot_mod_barrellong
+Magshot_Muzzle_Compensator:0 | magshot_mod_compensator
+Magshot_Barrel_MagneticRails:0 | magshot_mod_magneticrails
+Magshot_Muzzle_MuzzleBrake:0 | magshot_mod_muzzlebrake
+Magshot_Muzzle_ShockChargeBand:0 | magshot_mod_shockchargeband

@@ -1,0 +1,44 @@
+# ResonatorSniperRifle: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_T10
+barrel_cap_l:0 | barrel
+barrel_cap_r:0 | barrel
+Barrel_Standard:0 | barrel
+decalgrip:0 | decal
+Decalreceiver:0 | decal
+decalscope:0 | decal
+decalsMag:0 | decal
+Barrel_Fluted:0 | fluted
+grip_adjustable_1:0 | grip
+grip_adjustable_2:0 | grip
+Grip_Standard:0 | grip
+Grip_Trigger:0 | grip
+Mag_Large:0 | large_mag
+Laser_LaserSight:0 | laser_sight
+Barrel_Long:0 | long_barrel
+lp_Long_Barrel_cap_L_1:0 | long_barrel
+lp_Long_Barrel_cap_L_2:0 | long_barrel
+lp_Long_Barrel_cap_L_3:0 | long_barrel
+lp_Long_Barrel_cap_L_4:0 | long_barrel
+lp_Long_Barrel_cap_R_1:0 | long_barrel
+lp_Long_Barrel_cap_R_2:0 | long_barrel
+lp_Long_Barrel_cap_R_3:0 | long_barrel
+lp_Long_Barrel_cap_R_4:0 | long_barrel
+Optics_Scope_Long:0 | long_scope
+Mag_Standard:0 | mag
+Optics_Scope_Medium:0 | medium_scope
+Muzzle_MuzzleBrake:0 | muzzle_brake
+Muzzle_Compensator:0 | muzzle_compensator
+Muzzle_Suppressor:0 | muzzle_suppressor
+receiver:0 | receiver
+Receiver_ChargingHandle:0 | receiver
+Optics_Scope_Recon:0 | recon_scope
+Laser_ReconSight:0 | recon_sight
+Optics_Scope_Standard:0 | scope
+Optics_Scope_Short:0 | short_scope
+Barrel_Stabilizing:0 | stabilizing_barrel
+Grip_Tactical:0 | tactical_stock
+lp_Tactical_Stock_adjustable:0 | tactical_stock

@@ -1,0 +1,41 @@
+# Tombstone: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B42
+Tombstone_Compensator001:0 | compensator
+Tombstone_Compensator:0 | compensator
+R_Tombstone_Ring:0 | ironsight
+Tombstone_Ironsight001:0 | ironsight
+Tombstone_Irosightfront002:0 | ironsight
+Tombstone_LargeMag:0 | largemag
+Lazersight:0 | lasersight
+Tombstone_LongBarrel:0 | longbarrel
+Compensator001:0 | mods_tombstone_compensator
+Compensator:0 | mods_tombstone_compensator
+LargeMag:0 | mods_tombstone_largemag
+LongBarrel:0 | mods_tombstone_longbarrel
+MuzzleBreak:0 | mods_tombstone_muzzlebreak
+Supressor001:0 | mods_tombstone_supressor
+Tombstone_MuzzleBreak:0 | muzzlebreak
+ReconScope:0 | reconscope
+Reflexsight_tom:0 | reflexsight
+Tombstone_Supressor:0 | suppressor
+body3:0 | tombstone_barrel
+R_Tombstone_Mag:1 | tombstone_barrel
+R_Tombstone_Shell:0 | tombstone_barrel
+R_Tombstone_Ventcap_L:0 | tombstone_barrel
+R_Tombstone_Ventcap_R:1 | tombstone_barrel
+TombStone_Body:1 | tombstone_barrel
+R_Tombstone_Mag:0 | tombstone_decals
+R_Tombstone_Scope:1 | tombstone_decals
+R_Tombstone_Ventcap_L:1 | tombstone_decals
+R_Tombstone_Ventcap_R:0 | tombstone_decals
+R_Tombstone_WrenchA:1 | tombstone_decals
+TombStone_Body:0 | tombstone_decals
+R_Tombstone_Trigger:0 | tombstone_grip
+TombStone_Body:2 | tombstone_grip
+R_Tombstone_WrenchA:0 | tombstone_receiver
+TombStone_Body:3 | tombstone_receiver
+R_Tombstone_Scope:0 | tombstone_scope

@@ -1,0 +1,26 @@
+# PumpShotgun: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B32
+PumpShotgun_Barrel_Short:2 | pumpshotgun_barrel
+PumpShotgun_Barrel_Standard:2 | pumpshotgun_barrel
+Front_BeltLoop:0 | pumpshotgun_grip
+Grip_BeltLoop:0 | pumpshotgun_grip
+Grip_Trigger:0 | pumpshotgun_grip
+PumpShotgun_Receiver:0 | pumpshotgun_grip
+PumpShotgun_Stock_Short:0 | pumpshotgun_grip
+PumpShotgun_Stock_Standard:0 | pumpshotgun_grip
+PumpShotgun_Barrel_Short:3 | pumpshotgun_ironsight
+PumpShotgun_Barrel_Standard:3 | pumpshotgun_ironsight
+PumpShotgun_Muzzle_Choke:0 | pumpshotgun_mod_choke
+PumpShotgun_Muzzle_Compensator:0 | pumpshotgun_mod_compensator
+PumpShotgun_Muzzle_MuzzleBrake:0 | pumpshotgun_mod_muzzlebrake
+PumpShotgun_Stock_Standard:1 | pumpshotgun_mod_stock
+PumpShotgun_Muzzle_Suppressor:0 | pumpshotgun_mod_suppressor
+Cartridge_New:0 | pumpshotgun_projectile
+Cartridge_Spent:0 | pumpshotgun_projectile
+Pump_Grip:0 | pumpshotgun_pump
+Pump_Grip:1 | pumpshotgun_receiver
+PumpShotgun_Receiver:1 | pumpshotgun_receiver

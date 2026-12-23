@@ -1,0 +1,28 @@
+# RussianAssaultRifle: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B37
+IronSight_Pin:0 | russianassaultrifle_barrel
+RussianAssaultRifle_Barrel:0 | russianassaultrifle_barrel
+RussianAssaultRifle_Barrel_Short:0 | russianassaultrifle_barrel_short
+RussianAssaultRifle_Grip:0 | russianassaultrifle_grip
+RussianAssaultRifle_Reload_Clip:2 | russianassaultrifle_grip
+RussianAssaultRifle_Trigger:0 | russianassaultrifle_grip
+RussianAssaultRifle_Grip_Tactical:0 | russianassaultrifle_grip_tactical
+RussianAssaultRifle_Laser:0 | russianassaultrifle_laser
+MagPlate:3 | russianassaultrifle_magazine
+RussianAssaultRifle_Bullet:0 | russianassaultrifle_magazine
+RussianAssaultRifle_Bullet_Mag:3 | russianassaultrifle_magazine
+RussianAssaultRifle_Magazine:0 | russianassaultrifle_magazine
+RussianAssaultRifle_Magazine_Drum:0 | russianassaultrifle_magazine_drum
+RussianAssaultRifle_Muzzle:0 | russianassaultrifle_muzzle
+RussianAssaultRifle_Bolt:1 | russianassaultrifle_receiver
+RussianAssaultRifle_BoltCarrier:1 | russianassaultrifle_receiver
+RussianAssaultRifle_Receiver:0 | russianassaultrifle_receiver
+RussianAssaultRifle_Safety:1 | russianassaultrifle_receiver
+RussianAssaultRifle_Scope_Reflex:2 | russianassaultrifle_scope_mount
+RussianAssaultRifle_Scope_Reflex:0 | russianassaultrifle_scope_reflex
+RussianAssaultRifle_Suppressor:0 | russianassaultrifle_suppressor
+RussianHuntingRifle_Magazine_Short:0 | russianhuntingrifle_magazine

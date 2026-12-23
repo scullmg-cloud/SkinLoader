@@ -1,0 +1,46 @@
+# MGP_LaserRifle: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_T09
+MGP_Grip_Stock_Ergo_Decal:0 | mgp_ballisticrifle_decal
+MGP_Grip_Stock_Sniper_Decal:0 | mgp_ballisticrifle_decal
+MGP_Grip_Stock_Standard_Decal:0 | mgp_ballisticrifle_decal
+MGP_Grip_Stock_Thumbhole_Decal:0 | mgp_ballisticrifle_decal
+MGP_LaserPointer_Decal:0 | mgp_ballisticrifle_decal
+MGP_Optics_RedDot_Decal:0 | mgp_ballisticrifle_decal
+MGP_Optics_ScopeShort_Decal:0 | mgp_ballisticrifle_decal
+MGP_Optics_ScopeSniper_Decal:0 | mgp_ballisticrifle_decal
+MGP_LaserPointer:0 | mgp_laserpointer
+MGP_Barrel_Advanced_LaserRifle:0 | mgp_laserrifle_barrel_advanced
+MGP_Barrel_Standard_LaserRifle:0 | mgp_laserrifle_barrel_standard
+MGP_Barrel_Advanced_LaserRifle_Decal:0 | mgp_laserrifle_decal
+MGP_Barrel_Standard_Decal_LaserRifle:0 | mgp_laserrifle_decal
+MGP_Foregrip_Advanced_LaserRifle_Decal:0 | mgp_laserrifle_decal
+MGP_Foregrip_Standard_Decal_LaserRifle:0 | mgp_laserrifle_decal
+MGP_Handguard_Advanced_LaserRifle_Decal:0 | mgp_laserrifle_decal
+MGP_Handguard_Standard_Decal_LaserRifle:0 | mgp_laserrifle_decal
+MGP_Magazine_HighCap_LaserRifle_Decal:0 | mgp_laserrifle_decal
+MGP_Magazine_Standard_Decal_LaserRifle:0 | mgp_laserrifle_decal
+MGP_Optics_IronSights_Standard_Decal_LaserRifle:0 | mgp_laserrifle_decal
+MGP_Receiver_Lower_Decal_LaserRifle:0 | mgp_laserrifle_decal
+MGP_Receiver_Upper_Decal_LaserRifle:0 | mgp_laserrifle_decal
+MGP_Foregrip_Standard_LaserRifle:0 | mgp_laserrifle_foregrip
+MGP_Foregrip_Advanced_LaserRifle:0 | mgp_laserrifle_foregrip_advanced
+MGP_Handguard_Standard_LaserRifle:0 | mgp_laserrifle_handguard
+MGP_Handguard_Advanced_LaserRifle:0 | mgp_laserrifle_handguard_advanced
+MGP_Magazine_HighCap_LaserRifle:0 | mgp_laserrifle_magazine_highcap
+MGP_Magazine_Standard_LaserRifle:0 | mgp_laserrifle_magazine_standard
+MGP_Optics_IronSights_Standard_LaserRifle:0 | mgp_laserrifle_optics_ironsights_standard
+MGP_MagRelease_LaserRifle:0 | mgp_laserrifle_receiver_lower
+MGP_Receiver_Lower_LaserRifle:0 | mgp_laserrifle_receiver_lower
+MGP_Trigger_LaserRifle:0 | mgp_laserrifle_receiver_lower
+MGP_Receiver_Upper_LaserRifle:0 | mgp_laserrifle_receiver_upper
+MGP_Optics_RedDot:0 | mgp_optics_reddot
+MGP_Optics_ScopeShort:0 | mgp_optics_scopeshort
+MGP_Optics_ScopeSniper:0 | mgp_optics_scopesniper
+MGP_Grip_Stock_Ergo:0 | mgp_stock_ergo
+MGP_Grip_Stock_Sniper:0 | mgp_stock_sniper
+MGP_Grip_Stock_Standard:0 | mgp_stock_standard
+MGP_Grip_Stock_Thumbhole:0 | mgp_stock_thumbhole

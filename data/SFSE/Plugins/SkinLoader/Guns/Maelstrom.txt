@@ -1,0 +1,44 @@
+# Maelstrom: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B21
+Maelstrom_MuzzleBrake:1 | beowulf_muzzlebrake
+Maelstrom_BarrelFluted:1 | maelstrom_barrellong
+Computer:0 | maelstrom_computer
+Tape:0 | maelstrom_computer
+Maelstrom_Decals:0 | maelstrom_decals
+Object001:0 | maelstrom_decals
+Object002:0 | maelstrom_decals
+Object003:0 | maelstrom_decals
+Maelstrom_IronSights:0 | maelstrom_ironsights
+Maelstrom_MagStandard:0 | maelstrom_mag
+Mag_Follower002:0 | maelstrom_mag
+Maelstrom_MagDrum:1 | maelstrom_magdrum
+Mag_Follower:1 | maelstrom_magdrum
+Maelstrom_MagLarge:1 | maelstrom_maglarge
+Mag_Follower:1 | maelstrom_maglarge
+Maelstrom_MuzzleBrake:0 | maelstrom_muzzle_muzzlebrake
+Maelstrom_MuzzleBrake_Red:1 | maelstrom_muzzlebrakered
+Barrel:0 | maelstrom_receiverfront
+FrontCover:0 | maelstrom_receiverfront
+Maelstrom_BoltFace:0 | maelstrom_receiverfront
+Maelstrom_BCG:0 | maelstrom_receiverrear
+Maelstrom_Body:0 | maelstrom_receiverrear
+Maelstrom_Bolt:1 | maelstrom_receiverrear
+Maelstrom_BoltRelease_1:0 | maelstrom_receiverrear
+Maelstrom_BoltRelease_2:1 | maelstrom_receiverrear
+Maelstrom_MagRelease_1:0 | maelstrom_receiverrear
+Maelstrom_MagRelease_2:0 | maelstrom_receiverrear
+Maelstrom_SelectorSwitch_1:0 | maelstrom_receiverrear
+Maelstrom_SelectorSwitch_2:1 | maelstrom_receiverrear
+Maelstrom_Trigger:0 | maelstrom_receiverrear
+Maelstrom_ReflexSight:1 | maelstrom_reflexsight
+Maelstrom_Scope:1 | maelstrom_scope
+Scope_Knobs:0 | maelstrom_scopeknobs
+Maelstrom_GripStandard:0 | maelstrom_stockstandard
+Maelstrom_GripTactical:1 | maelstrom_stocktactical
+Maelstrom_Suppressor:1 | maelstrom_suppressor
+SuppressorLugs:1 | maelstrom_suppressor
+Maelstrom_ThreadProtectors:1 | maelstrom_threadprotectors_corrected

@@ -1,0 +1,17 @@
+# AntiqueSMG: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_T03
+AntiqueSMG_Barrel_Standard:0 | antiquesmg_barrel-suppressor
+AntiqueSMG_Barrel_Suppressor:0 | antiquesmg_barrel-suppressor
+AntiqueSMG_Grip:0 | antiquesmg_grip_standard
+AntiqueSMG_Trigger:0 | antiquesmg_grip_standard
+AntiqueRevolver_Magazine_Bullet:0 | antiquesmg_magazine_standard
+AntiqueSMG_Magazine_Standard:0 | antiquesmg_magazine_standard
+AntiqueSMG_Bolt:0 | antiquesmg_receiver
+AntiqueSMG_ChargingHandle:0 | antiquesmg_receiver
+AntiqueSMG_DustCover:0 | antiquesmg_receiver
+AntiqueSMG_MagCatch:0 | antiquesmg_receiver
+AntiqueSMG_Receiver:0 | antiquesmg_receiver

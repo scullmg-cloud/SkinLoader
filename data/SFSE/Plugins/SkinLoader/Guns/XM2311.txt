@@ -1,0 +1,28 @@
+# XM2311: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B44
+M1919_FlashLight:0 | m1919_attachments
+M1919_Grip_Tactical:0 | m1919_grip_tactical
+M1919_Ammo:0 | m1919_magazine
+M1919_Magazine:0 | m1919_magazine
+M1919_Magazine_Extended:0 | m1919_magazine
+M1919_Compensator:0 | m1919_muzzle
+M1919_Suppressor:0 | m1919_muzzle
+M1919_Suppressor_Short:0 | m1919_muzzle
+1919_Firing_Trigger:0 | m1919_receiver_custom
+1919_Magazine_Release:0 | m1919_receiver_custom
+1919_Pin:0 | m1919_receiver_custom
+1919_Receiver_Custom:0 | m1919_receiver_custom
+1919_Safty:0 | m1919_receiver_custom
+1919_Trigger:0 | m1919_receiver_custom
+M1919_Optic_Red_Dot:2 | m1919_scope_mount
+M1919_Optic_Zoom:1 | m1919_scope_mount
+M1919_Scope_Mount:0 | m1919_scope_mount
+M1919_Optic_Red_Dot:0 | m1919_scope_red_dot
+M1919_Optic_Zoom:0 | m1919_scope_zoom
+1919_Barrel_blocker_Custom:0 | m1919_slide_custom
+1919_Barrel_Custom:0 | m1919_slide_custom
+M1919_Slide_Custom:0 | m1919_slide_custom

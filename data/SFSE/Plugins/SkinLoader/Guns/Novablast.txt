@@ -1,0 +1,42 @@
+# Novablast: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B28
+Novablast_Cover:0 | novablast_cover
+Novablast_LightLaser_LaserSight:2 | novablast_cover
+Novablast_Body:1 | novablast_grip
+Novablast_Mag:0 | novablast_magazine
+Novablast_Body:0 | novablast_receiver
+Novablast_Magazine_Plate:0 | novablast_receiver
+Novablast_Release_L:0 | novablast_receiver
+Novablast_Release_R:0 | novablast_receiver
+Novablast_Trigger:0 | novablast_receiver
+Novablast_Optics_ShortScope:0 | novablast_shortscope
+Novablast_Body:2 | novablast_stock
+Novablast_Barrel_Standard:0 | novablast_upper
+Novablast_Selector:0 | novablast_upper
+Novablast_Upper:0 | novablast_upper
+Novablast_Barrel_Long_Decals:0 | novalight_decals
+Novablast_Body_Decals:0 | novalight_decals
+Novablast_Cover_Decals:0 | novalight_decals
+Novablast_FocalLens_Decals:0 | novalight_decals
+Novablast_FocusNozzle_Decals:0 | novalight_decals
+Novablast_optics_decals:0 | novalight_decals
+Novablast_ReflexSight_Decals:0 | novalight_decals
+Novablast_Release_R_Decals:0 | novalight_decals
+Novablast_Upper_Decals:0 | novalight_decals
+Novalight_Magazine_Decals:0 | novalight_decals
+NovaLight_ReleaseButton_L_Decals:0 | novalight_decals
+Novablast_Barrel_Long:5 | novalight_mod_barrellong
+Novablast_Barrel_Long_Bolts:0 | novalight_mod_barrellong_bolts
+Novablast_Optics_Bolts:0 | novalight_mod_barrellong_bolts
+Novablast_Muzzle_FocalLens:3 | novalight_mod_focallens
+Novablast_Muzzle_FocusNozzle:2 | novalight_mod_focusnozzle
+Novabolts_FocusNozzle_Bolts:0 | novalight_mod_focusnozzle_bolts
+Novablast_LightLaser_LaserSight:0 | novalight_mod_lasersight
+Novablast_LightLaser_LaserSight:1 | novalight_mod_lasersight
+Novablast_LightLaser_LaserSight_Bolts:0 | novalight_mod_lasersight_bolts
+Novablast_Optics_ReflexSight:1 | novalight_mod_reflexsight
+Novablast_ReflexSight_Bolts:0 | novalight_mod_reflexsight_bolts

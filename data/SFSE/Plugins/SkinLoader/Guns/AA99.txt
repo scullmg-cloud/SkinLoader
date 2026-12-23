@@ -1,0 +1,49 @@
+# AA99: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B01
+AR99_Reflex:0 | aa99_reflex
+AR99_Flap_1:0 | ar99_barrel
+AR99_Flap_2:0 | ar99_barrel
+AR99_Flap_3:0 | ar99_barrel
+AR99_Flap_4:0 | ar99_barrel
+AR99_Flap_6:0 | ar99_barrel
+AR99_Flap_7:0 | ar99_barrel
+AR99_NullBarrel:0 | ar99_barrel
+Barrel_High:0 | ar99_barrel
+AR99_Decals:0 | ar99_decalsfix
+Decals_Barrel:0 | ar99_decalsfix
+Decals_Mag:0 | ar99_decalsfix
+Decals_Mag_Drum:0 | ar99_decalsfix
+Decals_Mag_Small:0 | ar99_decalsfix
+Decals_Selector:0 | ar99_decalsfix
+Decals_Sock:0 | ar99_decalsfix
+DecalScope:0 | ar99_decalsfix
+AR99_IronSights:0 | ar99_ironsights
+Object012:0 | ar99_ironsights
+AR99_LaserLight:0 | ar99_laserlight
+AR99_Barrel_Long:0 | ar99_longbarrel
+AR99_Ammo_11mm:0 | ar99_mag
+AR99_Mag:0 | ar99_mag
+AR99_Mag_Drum:0 | ar99_mag_drum
+AR99_Mag_Small:0 | ar99_mag_small
+AR99_MuzzleBreak:0 | ar99_muzzlebreak
+AR99_Body:0 | ar99_receiver
+AR99_Bolt:0 | ar99_receiver
+AR99_BoltCatch_1:0 | ar99_receiver
+AR99_Charging_Handle:0 | ar99_receiver
+AR99_DustCover_1:0 | ar99_receiver
+AR99_DustCover_2:0 | ar99_receiver
+AR99_MagRelease_1:0 | ar99_receiver
+AR99_MagRelease_2:0 | ar99_receiver
+AR99_Trigger:0 | ar99_receiver
+AR99_Scope:0 | ar99_scope
+AR99_Barrel_Stabilizing:0 | ar99_stabilizing_barrel
+AR99_SelectorSwitch_1:0 | ar99_stock
+Object013:0 | ar99_stock
+Stock_High:0 | ar99_stock
+Stock_Standard:0 | ar99_stock
+AR99_Stock_Tactical:0 | ar99_stock_tactical
+AR99_MuzzleSupressor:0 | ar99_suppressor

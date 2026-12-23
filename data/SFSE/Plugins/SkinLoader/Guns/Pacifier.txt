@@ -1,0 +1,30 @@
+# Pacifier: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B31
+PacifierShotgun_Laser_Large:1 | lasersight
+chock:0 | mods_chokemuzzle
+PacifierShotgun_Body:0 | pacifier_barrel
+PacifierShotgun_Componsator:0 | pacifier_componsator
+PacifierShotgun_Body:1 | pacifier_decals
+PacifierShotgun_Magazine:1 | pacifier_decals
+PacifierShotgun_Body:6 | pacifier_grip
+PacifierShotgun_Grip_Selector:0 | pacifier_grip
+PacifierShotgun_Trigger:0 | pacifier_grip
+PacifierShotgun_Magazine:0 | pacifier_mag
+PacifierShotgun_Magazine_Extended:0 | pacifier_mag_large
+PacifierShotgun_MuzzleBreak:0 | pacifier_muzzlebrake
+PacifierShotgun_Body:2 | pacifier_optic
+PacifierShotgun_IronSight:2 | pacifier_optic
+PacifierShotgun_Sight_Reflex:2 | pacifier_optic
+PacifierShotgun_Pump:0 | pacifier_pump
+PacifierShotgun_Body:5 | pacifier_receiver1
+PacifierShotgun_Body:4 | pacifier_receiver2
+PacifierShotgun_Bolt_A:0 | pacifier_receiver2
+PacifierShotgun_Bolt_B:0 | pacifier_receiver2
+PacifierShotgun_Receiver_MagRelease_L:0 | pacifier_receiver2
+PacifierShotgun_Receiver_takedown:0 | pacifier_receiver2
+PacifierShotgun_Stock:0 | pacifier_stock
+PacifierShotgun_Suppressor:0 | pacifier_suppressor

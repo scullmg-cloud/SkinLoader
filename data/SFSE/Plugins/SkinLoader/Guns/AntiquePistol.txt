@@ -1,0 +1,17 @@
+# AntiquePistol: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_T01
+AntiquePistol_Grip_Standard:0 | antiquepistol_grip
+AntiquePistol_Magazine:0 | antiquepistol_mag
+AntiquePistol_Barrel:0 | antiquepistol_receiver
+AntiquePistol_Bolt01:0 | antiquepistol_receiver
+AntiquePistol_Bolt02:0 | antiquepistol_receiver
+AntiquePistol_Bolt03:0 | antiquepistol_receiver
+AntiquePistol_MagRelease:0 | antiquepistol_receiver
+AntiquePistol_Receiver:0 | antiquepistol_receiver
+AntiquePistol_Safety:0 | antiquepistol_receiver
+AntiquePistol_SafetyLever:0 | antiquepistol_receiver
+AntiquePistol_trigger:0 | antiquepistol_receiver

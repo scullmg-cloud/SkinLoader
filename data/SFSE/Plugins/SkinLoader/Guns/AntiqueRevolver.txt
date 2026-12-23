@@ -1,0 +1,22 @@
+# AntiqueRevolver: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_T02
+Grip_Standard:0 | antiquerevolver_grip_standard
+Barrel_Standard_Misc:0 | antiquerevolver_receiver
+Cylinder_Release_misc:0 | antiquerevolver_receiver
+Hammer_misc:0 | antiquerevolver_receiver
+Magazine_AmmoProjectile_01:0 | antiquerevolver_receiver
+Magazine_AmmoProjectile_02:0 | antiquerevolver_receiver
+Magazine_AmmoProjectile_03:0 | antiquerevolver_receiver
+Magazine_AmmoProjectile_04:0 | antiquerevolver_receiver
+Magazine_AmmoProjectile_05:0 | antiquerevolver_receiver
+Magazine_AmmoProjectile_06:0 | antiquerevolver_receiver
+Magazine_Cylinder:0 | antiquerevolver_receiver
+Magazine_Extractor:0 | antiquerevolver_receiver
+Magazine_MoonClip:0 | antiquerevolver_receiver
+Receiver_Standard:0 | antiquerevolver_receiver
+Trigger_Standard:0 | antiquerevolver_receiver
+M1919_Magazine:0 | m1919_magazine

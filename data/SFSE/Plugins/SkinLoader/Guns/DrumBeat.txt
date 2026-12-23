@@ -1,0 +1,56 @@
+# DrumBeat: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B10
+Drumbeat_11mm002:1 | ar99_mag
+Drumbeat_11mm003_3:1 | ar99_mag
+Drumbeat_11mm_1:1 | ar99_mag
+Drumbeat_11mm_2:1 | ar99_mag
+Drumbeat_11mm_3:1 | ar99_mag
+Drumbeat_11mm_4:1 | ar99_mag
+Beowulf_SightsIron:0 | beowulf_sights
+DrumBeat_Compensator:1 | drumbeat_compensator
+Decals_MagDrum:0 | drumbeat_decals
+Decals_MagSmall:0 | drumbeat_decals
+Decals_MagStandard:0 | drumbeat_decals
+Decals_Receiver:0 | drumbeat_decals
+Decals_ShortStock:0 | drumbeat_decals
+Decals_Stock:0 | drumbeat_decals
+Object003:0 | drumbeat_decals
+DrumBeat_Laser:1 | drumbeat_laser
+Drumbeat_Follower001:1 | drumbeat_mag
+Drumbeat_Follower003:1 | drumbeat_mag
+Drumbeat_Follower_1:1 | drumbeat_mag
+Drumbeat_Mag:1 | drumbeat_mag
+DrumBeat_MagSmall:0 | drumbeat_magsmall
+DrumBeat_MagMid:1 | drumbeat_magstandard
+DrumBeat_MuzzleBrake:0 | drumbeat_muzzlebrake
+Drumbeat_BCG:1 | drumbeat_receiver
+DrumBeat_Body:1 | drumbeat_receiver
+Drumbeat_BoltCatch_1:1 | drumbeat_receiver
+Drumbeat_BoltCatch_2:1 | drumbeat_receiver
+Drumbeat_Release_1:1 | drumbeat_receiver
+Drumbeat_Release_2:1 | drumbeat_receiver
+Drumbeat_SlingRing_1:1 | drumbeat_receiver
+Drumbeat_SlingRing_2:1 | drumbeat_receiver
+Drumbeat_SlingSwivel_1:1 | drumbeat_receiver
+Drumbeat_Trigger:1 | drumbeat_receiver
+DrumBeat_ReflexSight:1 | drumbeat_reflexsight
+DrumBeat_MediumScope:1 | drumbeat_scope1
+DrumBeat_ScopeTac:1 | drumbeat_scope2
+DrumBeat_GripStock:0 | drumbeat_stock
+Drumbeat_Selector:1 | drumbeat_stock
+Drumbeat_SlingRing_007:0 | drumbeat_stock
+Drumbeat_SlingRing_008:1 | drumbeat_stock
+Drumbeat_SlingSwivel_003:1 | drumbeat_stock
+DrumBeat_GripStockless:1 | drumbeat_stockshort
+SlingRing1:1 | drumbeat_stockshort
+SlingRing2:1 | drumbeat_stockshort
+DrumBeat_Suppressor:1 | drumbeat_suppressor
+Scope_Decals001:0 | grendel_scopedecals
+Scope_Decals:0 | grendel_scopedecals
+Tritium_004:0 | grendel_tritium
+Tritium_005:0 | grendel_tritium
+Tritium_3:0 | grendel_tritium

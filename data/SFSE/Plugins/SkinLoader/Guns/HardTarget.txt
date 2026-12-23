@@ -1,0 +1,45 @@
+# HardTarget: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B14
+_50CalBullet:0 | 50calcaseless
+HardTarget_50CalAmmo:0 | 50calcaseless
+Scope_Decals001:0 | grendel_scopedecals
+Scope_Decals005:0 | grendel_scopedecals
+HardTarget_BarrelFluted:1 | hardtaget_barrelfluted
+HardTarget_BarrelStandard:0 | hardtarget_barrel
+HardTarget_BarrelLight:1 | hardtarget_barrellight
+HardTarget_LongBarrel:1 | hardtarget_barrellong
+HardTarget_TacBarrel:1 | hardtarget_barreltec
+HardTarget_Compensator:1 | hardtarget_compensator
+Decals002:0 | hardtarget_decals
+Mag_Decals:0 | hardtarget_decals
+Scope_Decals004:0 | hardtarget_decals
+HardTarget_GripStandard:0 | hardtarget_gripstock
+HardTarget_Laser_Large:1 | hardtarget_laserl
+HardTarget_Mag:0 | hardtarget_mag
+HardTarget_MagFollower:0 | hardtarget_mag
+HardTarget_MuzzleBrake:0 | hardtarget_muzzlebrake
+HardTarget_Bipod:0 | hardtarget_receiverfront
+HardTarget_Body:0 | hardtarget_receiverfront
+HardTarget_SlingRing1:0 | hardtarget_receiverfront
+HardTarget_SlingSwivel1:0 | hardtarget_receiverfront
+HardTarget_Body:1 | hardtarget_receiverrear
+HardTarget_ChargingHandle:1 | hardtarget_receiverrear
+HardTarget_Release:1 | hardtarget_receiverrear
+HardTarget_Safety:1 | hardtarget_receiverrear
+HardTarget_SlingRing2:1 | hardtarget_receiverrear
+HardTarget_SlingSwivel2:1 | hardtarget_receiverrear
+HardTarget_Trigger:1 | hardtarget_receiverrear
+HardTarget_ReflexSight:1 | hardtarget_reflexsight
+HardTarget_ScopeLarge:0 | hardtarget_scope
+Scope_knob:0 | hardtarget_scope
+Scope_regulator:0 | hardtarget_scope
+HardTarget_ScopeTac:1 | hardtarget_scope1
+HardTarget_ScopeSmall:1 | hardtarget_scope2
+Scope_Decals003:0 | hardtarget_scopedecals
+HardTarget_Suppressor:1 | hardtarget_suppressor
+HardTarget_GripTactical:1 | hardtarget_tacticalgrip
+HardTarget_Laser_Small:1 | shotty_laser

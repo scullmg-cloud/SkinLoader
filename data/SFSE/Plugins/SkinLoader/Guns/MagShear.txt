@@ -1,0 +1,47 @@
+# MagShear: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B23
+Magshear_BarrelInner_Long:0 | magpulse_barrel
+Magshear_BarrelInner_MagneticRails:0 | magpulse_barrel
+Magshear_BarrelInner_Short:0 | magpulse_barrel
+Magshear_BarrelInner_Standard:0 | magpulse_barrel
+Magshear_Muzzle_Compensator:0 | magpulse_compensator
+Magshear_Barrel_Long_Decals01:1 | magpulse_decals
+Magshear_Barrel_Short_Decals01:1 | magpulse_decals
+Magshear_Barrel_Standard_Decals01:1 | magpulse_decals
+MagShear_Receiver_Decals01:0 | magpulse_decals
+Shear_Mag1_Decals01:1 | magpulse_decals
+Shear_Mag1_Decals02:1 | magpulse_decals
+AmmoPlus:0 | magpulse_magpowerlabel
+MagPulse_PowerScreen_MagLogo:0 | magpulse_magpowerlabel
+Magshear_Muzzle_MuzzleBreak:0 | magpulse_muzzlebrake
+MagPulse_PowerScreen_ChargeIndicator:0 | magpulse_powerindicator
+Magshear_Barrel_Long:2 | magshear_barrel
+Magshear_Barrel_MagneticRails:1 | magshear_barrel
+Magshear_Barrel_Short:2 | magshear_barrel
+Magshear_Barrel_Standard:0 | magshear_barrel
+MagShear_Receiver:1 | magshear_barrel
+Shear_Latch_Bottom:1 | magshear_barrel
+Shear_Latch_Top:1 | magshear_barrel
+Shear_Mag1:1 | magshear_barrel
+Shear_Mag:1 | magshear_barrel
+Shear_Rail:1 | magshear_barrel
+Magshear_Barrel_Long:3 | magshear_decals
+Magshear_Barrel_Long_Decals:3 | magshear_decals
+Magshear_Barrel_MagneticRails_Decals:3 | magshear_decals
+Magshear_Muzzle_ShockChargeBand_Decals:3 | magshear_decals
+MagShear_Receiver:3 | magshear_decals
+Shear_Mag1:3 | magshear_decals
+Shear_Mag:3 | magshear_decals
+Shear_Rail:3 | magshear_decals
+Magshear_Barrel_Long:1 | magshear_frame
+Magshear_Barrel_Short:1 | magshear_frame
+MagShear_Receiver:0 | magshear_frame
+Shear_Trigger:0 | magshear_frame
+Magshear_Barrel_Long:0 | magshear_mod_barrellong
+Magshear_Barrel_MagneticRails:0 | magshear_mod_magneticrails
+Magshear_Muzzle_ShockChargeBand:0 | magshear_mod_shockchargeband
+MagShear_Receiver:2 | magshear_stock

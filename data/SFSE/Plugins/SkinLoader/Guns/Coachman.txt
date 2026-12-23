@@ -1,0 +1,46 @@
+# Coachman: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B08
+12GShell_Cup:0 | 12gshotshell
+Coachman_Bullet_1:0 | 12gshotshell
+Coachman_Bullet_2:1 | 12gshotshell
+Coachman_MuzzelBreak:0 | choachman_muzzlebreak
+Coachman_BarrelShort:0 | coachman_barrelshort
+Coachman_BarrelShort_2:0 | coachman_barrelshort
+Coachman_BarrelShort_3:0 | coachman_barrelshort
+Coachman_BarrelShort_4:0 | coachman_barrelshort
+Coachman_BarrelStandart:0 | coachman_barrelstandard
+Coachman_BarrelStandart_2:0 | coachman_barrelstandard
+Coachman_BarrelStandart_3:0 | coachman_barrelstandard
+Coachman_BarrelStandart_4:0 | coachman_barrelstandard
+Coachman_Choke:0 | coachman_choke
+Coachman_Compensator:0 | coachman_compensator
+Coachman_BarrelLong:0 | coachman_decals
+Coachman_BarrelShort_Decal:0 | coachman_decals
+Coachman_Grip_7:0 | coachman_decals
+Coachman_StdStock_5:0 | coachman_decals
+Coachman_Stock:0 | coachman_decals
+Coachman_Grip_2:0 | coachman_grip
+Coachman_Grip_3:0 | coachman_grip
+Coachman_Grip_5:0 | coachman_grip
+Coachman_Latch:0 | coachman_grip
+Coachman_Trigger:0 | coachman_grip
+CoachmanShotgun_Body:0 | coachman_grip
+Coachman_Lazersight:0 | coachman_lasersight
+Coachman_ReflexsightBody:0 | coachman_reflexsight
+Coachman_Sight:0 | coachman_sight
+Reflex_Sight_Mount:0 | coachman_sight
+Coachman_StdStock:0 | coachman_ststock
+Coachman_StdStock_2:0 | coachman_ststock
+Coachman_StdStock_3:0 | coachman_ststock
+Coachman_StdStock_4:0 | coachman_ststock
+Reflex_Sight_Mount:1 | coachman_ststock
+Coachman_Suppressor:0 | coachman_suppressor
+Coachman_TacticalStock:0 | coachman_tacticalstock
+Coachman_TacticalStock_2:0 | coachman_tacticalstock
+Coachman_TacticalStock_3:0 | coachman_tacticalstock
+Coachman_TacticalStock_5:0 | coachman_tacticalstock
+Coachman_TacticalStock_6:0 | coachman_tacticalstock

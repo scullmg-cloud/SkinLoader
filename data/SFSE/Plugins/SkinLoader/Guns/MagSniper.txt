@@ -1,0 +1,34 @@
+# MagSniper: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B25
+MagSniper_Body:2 | magassault_battery
+MagSniper_Barrel_Standard:1 | magassault_decals
+MagSniper_Body:1 | magassault_decals
+Sniper_Trigger:1 | magassault_decals
+MagSniper_Body:0 | magassault_receiver
+MagPulse_PowerScreen_MagLogo:0 | magpulse_magpowerlabel
+MagPulse_PowerScreen_ChargeIndicator:0 | magpulse_powerindicator
+MagSniper_Muzzle_ShockChargeBand_Decals:3 | magshear_decals
+MagSniper_Muzzle_ShockChargeBand:0 | magshear_mod_shockchargeband
+MagSniper_Body:4 | magsniper
+Sniper_Barrel:2 | magsniper
+Sniper_Rail4:1 | magsniper
+MagSniper_Barrel_Standard:0 | magsniper_barrel
+MagSniper_Body:3 | magsniper_barrel
+Sniper_Barrel:0 | magsniper_barrel
+Sniper_Rail1:0 | magsniper_barrel
+Sniper_Rail2:0 | magsniper_barrel
+Sniper_Rail3:0 | magsniper_barrel
+Sniper_Rail4:0 | magsniper_barrel
+MagSniper_Barrel_Long:0 | magsniper_barrel_long
+MagSniper_Barrel_Stabilizing:0 | magsniper_barrel_stabilizing
+MagSniper_Magazine:0 | magsniper_mag
+MagSniper_Magazine_Large:0 | magsniper_mag_large
+MagSniper_MagneticRail:0 | magsniper_magneticrail
+MagSniper_Muzzle_Break:0 | magsniper_muzzle_break
+MagSniper_Muzzle_Compensator:0 | magsniper_muzzle_componsator
+MagSniper_Scope_Long:0 | magsniper_scope_long
+MagSniper_Scope_Recon:0 | magsniper_scope_recon

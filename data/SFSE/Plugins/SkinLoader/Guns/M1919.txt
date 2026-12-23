@@ -1,0 +1,24 @@
+# M1919: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B20
+M1919_Grip_Standard:0 | m1919_grip_standard
+M1919_Grip_Tactical:0 | m1919_grip_tactical
+M1919_Ammo:0 | m1919_magazine
+M1919_Magazine:0 | m1919_magazine
+M1919_Magazine_Extended:0 | m1919_magazine
+M1919_Compensator:0 | m1919_muzzle
+M1919_Suppressor:0 | m1919_muzzle
+M1919_Suppressor_Short:0 | m1919_muzzle
+1919_Firing_Trigger:0 | m1919_receiver_standard
+1919_Magazine_Release:0 | m1919_receiver_standard
+1919_Pin:1 | m1919_receiver_standard
+1919_Receiver_Basic:0 | m1919_receiver_standard
+1919_Safty:0 | m1919_receiver_standard
+1919_Trigger:0 | m1919_receiver_standard
+1919_Barrel:0 | m1919_slide_custom
+1919_Barrel_blocker_Custom:0 | m1919_slide_custom
+M1919_Ironsights_Standard:0 | m1919_slide_custom
+M1919_Slide_Standard:0 | m1919_slide_standard

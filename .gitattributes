@@ -1,0 +1,4 @@
+# Keep game files exactly as they are
+data/** -text
+*.esm binary
+*.dds binary

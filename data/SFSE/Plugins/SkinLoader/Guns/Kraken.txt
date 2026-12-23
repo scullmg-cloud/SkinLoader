@@ -1,0 +1,43 @@
+# Kraken: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B18
+Kraken_Ammo003:0 | 6mmct_short
+Kraken_Ammo:0 | 6mmct_short
+Kraken_Comp:1 | beowulf_muzzlebrake
+Kraken_BarrelLong:0 | kraken_barrelmods_01
+Kraken_BullBarrel:0 | kraken_barrelmods_01
+Kraken_Comp:0 | kraken_barrelmods_02
+Kraken_MuzzleBrakeLarge:0 | kraken_barrelmods_02
+Kraken_StubBarrel:0 | kraken_barrelmods_02
+Kraken_ThreadProtectors:0 | kraken_barrelmods_02
+Kraken_Bolt:1 | kraken_bolt
+Kraken_Decals2:0 | kraken_decals
+Kraken_Decals:0 | kraken_decals
+Kraken_Laser_Decals:0 | kraken_decals
+Kraken_ReflexSight_Decals:0 | kraken_decals
+Object002:0 | kraken_decals
+Plane004:0 | kraken_decals
+Kraken_Grip:0 | kraken_gripstandard
+Kraken_IronSights:0 | kraken_ironsights
+Kraken_Laser:0 | kraken_lasermod
+Kraken_MagDrum:0 | kraken_magmods
+Kraken_MagLarge:0 | kraken_magmods
+Kraken_Magazine:0 | kraken_magstandard
+Kraken_MagFollower001:0 | kraken_magstandard
+Kraken_MagFollower002:0 | kraken_magstandard
+Kraken_MagFollower:0 | kraken_magstandard
+Kraken_Muzzle:0 | kraken_muzzlebrake
+Kraken_ActionBar:0 | kraken_receiver
+Kraken_Body:0 | kraken_receiver
+Kraken_BoltCatch:0 | kraken_receiver
+Kraken_Selector:0 | kraken_receiver
+Kraken_Trigger:0 | kraken_receiver
+Thread_Protector:0 | kraken_receiver
+Kraken_Cover:0 | kraken_receiverupper
+Kraken_ReflexSight:0 | kraken_reflexmod
+Kraken_Suppressor:0 | kraken_suppressormod
+Kraken_SuppressorLugs001:0 | kraken_suppressormod
+Kraken_MuzzleBrake:1 | maelstrom_muzzlebrakered

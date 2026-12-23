@@ -1,0 +1,29 @@
+# Rattler: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B33
+Rattler_Glowsight02:0 | glowsight2
+Rattler_Glowsightfront001:0 | glowsight2
+Mods_Compensator:0 | mods_compensator
+Mods_LargeMag:0 | mods_largemage
+Lasersight01:0 | mods_lasersight
+Lasersight03:0 | mods_lasersight
+Mods_LongBerrel:0 | mods_longberrel
+Mods_Muzzlebreak:0 | mods_muzzlebreak
+Mods_Reflexsight:0 | mods_reflexsight
+Mods_Suppressor:0 | mods_suppressor
+Decal_grip:0 | rattler_decals
+Decal_mag:0 | rattler_decals
+Decals001:0 | rattler_decals
+Decals:0 | rattler_decals
+Decals_Slider:0 | rattler_decals
+R_Heater_Housing:0 | rattler_receiver
+R_Heater_Rod:0 | rattler_receiver
+Reciever:0 | rattler_receiver
+Heater_Body:0 | rattler_slideandlower
+R_Heater_Mag:0 | rattler_slideandlower
+R_Heater_MagLatch:0 | rattler_slideandlower
+R_Heater_Slide:0 | rattler_slideandlower
+R_Heater_Trigger:0 | rattler_slideandlower

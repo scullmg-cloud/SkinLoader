@@ -1,0 +1,23 @@
+# Quickstrike: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_S03
+Solstice_Amp:0 | solstice_amp
+Decals_Reflex2:0 | solstice_decals
+Decals_Reflex:0 | solstice_decals
+Decals_Solstice:0 | solstice_decals
+Solstice_GripErgonomic:0 | solstice_grips
+Solstice_GripStandard:0 | solstice_grips
+Solstice_GripTactical:0 | solstice_grips
+Capacitor:0 | solstice_receiver
+Object001:1 | solstice_receiver
+Solstice_Body:1 | solstice_receiver
+Solstice_Connector:1 | solstice_receiver
+Solstice_Rear_Knob:1 | solstice_receiver
+Solstice_Trigger:1 | solstice_receiver
+Solstice_ReflexStandard:1 | solstice_reflex1
+Solstice_ReflexTac:0 | solstice_reflex2
+VaruunSolstice_Laser_LaserSight:0 | varuunsolsticebarrel
+VaruunSolsticeBarrel:0 | varuunsolsticebarrel

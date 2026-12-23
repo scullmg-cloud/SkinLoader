@@ -1,0 +1,57 @@
+# Bridger: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B07
+Rocket_Mag01:0 | 20mmxpl_rocket_1_piece
+Rocket_Mag02:0 | 20mmxpl_rocket_1_piece
+Rocket_Mag03:0 | 20mmxpl_rocket_1_piece
+Rocket_Mag04:0 | 20mmxpl_rocket_1_piece
+Bridger_Barrel001:0 | barrel
+Bridger_Barrel:0 | barrel
+Sling_Ring_Front:1 | barrel
+Decals1_Donnottouch1:0 | decals
+Decals1_Donnottouch2:0 | decals
+Decals1_Donnottouch3:0 | decals
+Decals1_Donnottouch4:0 | decals
+Decals1_Donnottouch:0 | decals
+Decals1_polySurface11:0 | decals
+Decals1_polySurface12:0 | decals
+Decals1_polySurface13:0 | decals
+Decals1_polySurface14:0 | decals
+Decals1_polySurface15:0 | decals
+Decals1_polySurface16:0 | decals
+Decals1_polySurface17:0 | decals
+Decals1_polySurface1:0 | decals
+Decals1_polySurface6:0 | decals
+Decals1_polySurface8:0 | decals
+Decals1_polySurface9:0 | decals
+Decals1_Rocket_L003:0 | decals
+Decals1_Rocket_Rear_L003:0 | decals
+DustCover:1 | decals
+polySurface3_Decals1:0 | decals
+LazerSight:0 | lazersight
+LongBarrel1:0 | longbarrel
+LongMag:0 | longmag
+Bridger_Mag:1 | mag_tube
+Bridger_Body:2 | receiver
+Bridger_Bolt:1 | receiver
+Bridger_Trigger:1 | receiver
+Cover:0 | receiver
+Follower:1 | receiver
+Lock1:0 | receiver
+Lock2:0 | receiver
+MagLever:0 | receiver
+Bridger_Body:0 | receiver_002
+DustCover:0 | receiver_002
+ReconScope:0 | reconscope
+Reflexsight:0 | reflexsight
+IronSight:4 | sights
+Sight_Front:0 | sights
+Bridger_Body:1 | stock
+Bridger_Stock:0 | stock
+Sling_Ring_Rear:0 | stock
+stock003:0 | stock
+stock2:0 | stock
+TacticalStock:0 | tacticalstock

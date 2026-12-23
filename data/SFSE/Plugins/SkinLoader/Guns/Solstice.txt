@@ -1,0 +1,41 @@
+# Solstice: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B41
+Solstice_Release1:0 | barrel
+Solstice_Release2:0 | barrel
+Solstice_Release006:0 | barrel_02
+Solstice_Amp:0 | solstice_amp
+Solstice_MagBarrel1:0 | solstice_barrel
+Solstice_MagBarrel1_Laser:0 | solstice_barrel
+Solstice_MagBarre2_Laser:0 | solstice_barrel2
+Solstice_MagBarrel2:0 | solstice_barrel2
+Solstice_MagBarrelLong:0 | solstice_barrel3
+Solstice_MagBarrelLong_Laser:0 | solstice_barrel3
+Decals_Mag001:0 | solstice_decals
+Decals_Mag002:0 | solstice_decals
+Decals_Mag003:0 | solstice_decals
+Decals_Mag004:0 | solstice_decals
+Decals_Mag005:0 | solstice_decals
+Decals_Mag006:0 | solstice_decals
+Decals_Mag007:0 | solstice_decals
+Decals_Mag:0 | solstice_decals
+Decals_Reflex2:0 | solstice_decals
+Decals_Reflex:0 | solstice_decals
+Decals_Solstice:0 | solstice_decals
+Solstice_FocalArray:0 | solstice_focallens
+Solstice_FocalLens:0 | solstice_focallens
+Solstice_FocusNozzle:0 | solstice_focallens
+Solstice_GripErgonomic:0 | solstice_grips
+Solstice_GripStandard:0 | solstice_grips
+Solstice_GripTactical:0 | solstice_grips
+Capacitor:0 | solstice_receiver
+Object001:1 | solstice_receiver
+Solstice_Body:1 | solstice_receiver
+Solstice_Connector:1 | solstice_receiver
+Solstice_Rear_Knob:1 | solstice_receiver
+Solstice_Trigger:1 | solstice_receiver
+Solstice_ReflexStandard:1 | solstice_reflex1
+Solstice_ReflexTac:0 | solstice_reflex2

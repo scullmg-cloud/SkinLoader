@@ -1,0 +1,37 @@
+# Regulator: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B35
+Regulator_Bullet01:0 | barrel
+Regulator_Bullet02:0 | barrel
+Regulator_Bullet03:0 | barrel
+Regulator_Bullet04:0 | barrel
+Regulator_Bullet05:0 | barrel
+Regulator_Bullet06:0 | barrel
+Regulator_Bullet07:0 | barrel
+Regulator_Bullet08:0 | barrel
+Regulator_Bullets:0 | barrel
+Regulator_Mag2:0 | barrel
+Regulator_Mag:0 | barrel
+Mods___Regulator_Compensator:0 | compensator
+Regulator_Glowsight001:1 | glowsight
+Regulator_Glowsightfront:1 | glowsight
+Object001:1 | grip
+Regulator_Body:1 | grip
+Regulator_Bolt:1 | grip
+Regulator_Ironsight_front:1 | grip
+Regulator_Trigger:1 | grip
+Regulator_Ironsight_back:1 | ironsight
+Regulator_Ironsight_front:0 | ironsight
+Mods___Regulator_Long_Barrel:0 | longbarrel
+Lasersight004:0 | mods_lasersight
+Lasersight005:0 | mods_lasersight
+Mods___Regulator_Muzzle_Break:0 | muzzlebreak
+Regulator_Reflexsight:1 | reflexsight
+DECAL3:0 | regulator_decal
+Decal:0 | regulator_decal
+Decals:0 | regulator_decal
+Mods___Regulator_Short_Barrel:0 | shortbarrel
+Mods___Regulator_Suppressor:0 | supprerssor

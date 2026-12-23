@@ -1,0 +1,28 @@
+# InflictorPistol: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B15
+Magazine_Large_Decals:0 | eon_decals
+Magazine_Standard_Decals:0 | eon_decals
+Barrel_Standard:0 | inflictorpistol_barrel
+Magazine_Standard:0 | inflictorpistol_magazine
+Muzzle_ArcNozzle:0 | inflictorpistol_mod_arcnozzle
+Barrel_Long:0 | inflictorpistol_mod_barrellong
+Muzzle_FocalLens:0 | inflictorpistol_mod_focallens
+Muzzle_FocusNozzle:0 | inflictorpistol_mod_focusnozzle
+LaserSight:0 | inflictorpistol_mod_lasersight
+Magazine_Large:0 | inflictorpistol_mod_magazinelarge
+Optics_ReflexSight:0 | inflictorpistol_mod_reflexsight
+InflictorPistol_MagazineReleaseL:0 | inflictorpistol_receiver
+InflictorPistol_MagazineReleaseR:0 | inflictorpistol_receiver
+InflictorPistol_Trigger:0 | inflictorpistol_receiver
+Optics_GlowSights:0 | inflictorpistol_receiver
+Optics_IronSights:0 | inflictorpistol_receiver
+Receiver:0 | inflictorpistol_receiver
+Trijicon_Emissive:0 | inflictorpistol_receiver_emissiveteal
+InflictorPistol_Slide:0 | inflictorpistol_slide
+Magazine_Large_Decals2:0 | novalight_decals
+Magazine_Standard_Decals2:0 | novalight_decals
+Optics_ReflexSight_Decals:0 | novalight_decals

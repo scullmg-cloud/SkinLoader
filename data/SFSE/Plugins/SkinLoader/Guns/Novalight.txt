@@ -1,0 +1,37 @@
+# Novalight: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B29
+Novalight_Barrel_Long_Decals:0 | novalight_decals
+Novalight_FocalLens_Decals:0 | novalight_decals
+Novalight_FocusNozzle_Decals:0 | novalight_decals
+Novalight_LaserSight_Decals:0 | novalight_decals
+Novalight_Magazine_Decals:0 | novalight_decals
+Novalight_Magazine_Large_Decals:0 | novalight_decals
+Novalight_Receiver_Decals:0 | novalight_decals
+Novalight_ReflexSight_Decals:0 | novalight_decals
+NovaLight_ReleaseButton_L_Decals:0 | novalight_decals
+NovaLight_ReleaseButton_R_Decals:0 | novalight_decals
+Novalight_Slide_Decals:0 | novalight_decals
+NovaLight_Magazine:0 | novalight_magazine
+NovaLight_Magazine_Large:0 | novalight_magazine
+Novalight_Barrel_Long:5 | novalight_mod_barrellong
+Novalight_Barrel_Long_Bolts:0 | novalight_mod_barrellong_bolts
+Novalight_Muzzle_FocalLens:3 | novalight_mod_focallens
+Novalight_Muzzle_FocusNozzle:2 | novalight_mod_focusnozzle
+Novalight_FocusNozzle_Bolts:0 | novalight_mod_focusnozzle_bolts
+Novalight_LightLaser_LaserSight:4 | novalight_mod_lasersight
+Novalight_LightLaser_Lasersight_EmissiveBulb:0 | novalight_mod_lasersight
+Novalight_LightLaser_LaserSight_Bolts:0 | novalight_mod_lasersight_bolts
+Magazine_Large_Bottom:0 | novalight_mod_magazinelarge
+Novalight_Optics_ReflexSight:1 | novalight_mod_reflexsight
+Novalight_ReflexSight_Bolts:0 | novalight_mod_reflexsight_bolts
+NovaLight_Receiver:0 | novalight_receiver
+NovaLight_ReleaseButton_L:0 | novalight_receiver
+NovaLight_ReleaseButton_R:0 | novalight_receiver
+NovaLight_Trigger:0 | novalight_receiver
+Novalight_Barrel_Standard:0 | novalight_slide
+NovaLight_Selector:0 | novalight_slide
+NovaLight_Slide:0 | novalight_slide

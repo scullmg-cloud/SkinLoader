@@ -1,0 +1,41 @@
+# Orion: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B30
+OrionRifle_Optic_Scope:0 | m1919_scope_zoom
+Orion_Barrel_Long:1 | orionrifle_barrel
+OrionRifle_Barrel:0 | orionrifle_barrel
+OrionRifle_Barrel_Long:1 | orionrifle_barrel
+OrionRifle_Body:0 | orionrifle_barrel
+OrionRifle_Body:3 | orionrifle_barrel
+OrionRifle_ForeGrip:0 | orionrifle_barrel
+Orion_Barrel_Long:0 | orionrifle_barrel_long
+OrionRifle_Barrel_Long:0 | orionrifle_barrel_long
+OrionRifle_Body:1 | orionrifle_carryhandle
+Orion_Barrel_Long:2 | orionrifle_decal
+Orion_Barrel_Long:3 | orionrifle_decal
+OrionRifle_Barrel:1 | orionrifle_decal
+OrionRifle_Barrel:2 | orionrifle_decal
+OrionRifle_Body:2 | orionrifle_decal
+OrionRifle_Magazine:1 | orionrifle_decal
+OrionRifle_Magazine:2 | orionrifle_decal
+Magazine_Large_Decal:0 | orionrifle_decals_mods
+Stock_Tactical_Decal:0 | orionrifle_decals_mods
+OrionRifle_Grip_Trigger:0 | orionrifle_grip
+OrionRifle_Front_Sight:0 | orionrifle_ironsight
+OrionRifle_Magazine:0 | orionrifle_mag
+OrionRifle_Magazine_Large:0 | orionrifle_mag_large
+OrionRifle_Muzzle_Amplifier:0 | orionrifle_muzzle_amplifier
+OrionRifle_Muzzle_Extender:0 | orionrifle_muzzle_extender
+OrionRifle_FocusNozzle:0 | orionrifle_muzzle_focuser
+Latch_L:0 | orionrifle_receiver
+Latch_R:0 | orionrifle_receiver
+OrionRifle_Body:5 | orionrifle_receiver
+OrionRifle_Receiver_Lever_L:0 | orionrifle_receiver
+OrionRifle_Receiver_Lever_R:0 | orionrifle_receiver
+OrionRifle_Reflex_Sight:0 | orionrifle_reflex_sight
+OrionRifle_Stock:0 | orionrifle_stock
+OrionRifle_Stock_Tactical:0 | orionrifle_stock_tactical
+Orion_Laser:1 | shotty_laser

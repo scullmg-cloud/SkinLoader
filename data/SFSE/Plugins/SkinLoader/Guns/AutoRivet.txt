@@ -1,0 +1,32 @@
+# AutoRivet: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B03
+AutoRivet_LightLaser_LaserSight_Decals:0 | arcwelder_decals
+AutoRivet_Piston01:0 | autorivet_barrel
+AutoRivet_Piston02:0 | autorivet_barrel
+AutoRivet_Piston03:0 | autorivet_barrel
+AutoRivet_Body_Decals01:0 | autorivet_decals
+AutoRivet_Body_Decals03:0 | autorivet_decals
+AutoRivet_Decals01:0 | autorivet_decals
+AutoRivet_Decals04:0 | autorivet_decals
+Object001:0 | autorivet_decals
+AutoRivet_Body:1 | autorivet_grip
+AutoRivet_Body:3 | autorivet_magazine
+AutoRivet_Magazine:0 | autorivet_magazine
+AutoRivet_LightLaser_LaserSight:0 | autorivet_mod_lasersight
+AutoRivet_Body:0 | autorivet_receiver01
+AutoRivet_Trigger:0 | autorivet_receiver01
+AutoRivet_Body:2 | autorivet_receiver02
+AutoRivet_Rivet01:0 | autorivet_rivet
+AutoRivet_Rivet02:0 | autorivet_rivet
+AutoRivet_Rivet03:0 | autorivet_rivet
+AutoRivet_Rivet04:0 | autorivet_rivet
+AutoRivet_Rivet05:0 | autorivet_rivet
+AutoRivet_Rivet06:0 | autorivet_rivet
+AutoRivet_Rivet07:0 | autorivet_rivet
+AutoRivet_Rivet08:0 | autorivet_rivet
+AutoRivet_Rivet09:0 | autorivet_rivet
+AutoRivet_Rivet10:0 | autorivet_rivet

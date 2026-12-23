@@ -1,0 +1,29 @@
+# InflictorRifle: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B16
+InflictorRifle_Magazine_Standard_Decals:0 | eon_decals
+InflictorRifle_Barrel_Long_Tubes:0 | inflictorrifle_ironsights
+InflictorRifle_IronSights:0 | inflictorrifle_ironsights
+InflictorRifle_Magazine:0 | inflictorrifle_magazine
+InflictorRifle_ArcNozzle:0 | inflictorrifle_mod_arcnozzle
+InflictorRifle_FocalLens:0 | inflictorrifle_mod_arcnozzle
+InflictorRifle_FocusNozzle:0 | inflictorrifle_mod_arcnozzle
+InflictorRifle_Barrel_Long:1 | inflictorrifle_mod_barrellong
+InflictorRifle_Barrel_Stabilizing:2 | inflictorrifle_mod_barrelstabilizing
+InflictorRifle_FocalLens:3 | inflictorrifle_mod_focallens
+InflictorRifle_FocusNozzle:4 | inflictorrifle_mod_focusnozzle
+InflictorRifle_LaserSight:5 | inflictorrifle_mod_lasersight
+InflictorRifle_ReconScope:6 | inflictorrifle_mod_reconscope
+InflictorRifle_ReconScope:7 | inflictorrifle_mod_reflexsight
+InflictorRifle_ReflexSight:7 | inflictorrifle_mod_reflexsight
+InflictorRifle_ShortScope:7 | inflictorrifle_mod_reflexsight
+InflictorRifle_ShortScope:8 | inflictorrifle_mod_shortscope
+front_sight:0 | inflictorrifle_receiver
+InflictorRifle_Barrel_Standard:0 | inflictorrifle_receiver
+InflictorRifle_Receiver:0 | inflictorrifle_receiver
+InflictorRifle_Trigger:0 | inflictorrifle_receiver
+InflictorRifle_Magazine_Standard_Decals2:0 | novalight_decals
+Optics_ReflexSight_Decals:0 | novalight_decals

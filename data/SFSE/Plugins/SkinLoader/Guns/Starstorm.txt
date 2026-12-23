@@ -1,0 +1,42 @@
+# Starstorm: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_S06
+FocusLenseMuzzle:0 | focuslense
+FocusNozzle:0 | focusnozzle
+LongBarrel:0 | longbarrel
+Microgun_Ammo:0 | mircrogun_magazine
+LP_Barrelframe:0 | particlemachinegun_barrelframe
+LP_Barrelmuzzle_LP001:0 | particlemachinegun_barrelframe
+BarrelBase_LP_parts_LP001:0 | particlemachinegun_parts
+Grip_LP_parts_LP:0 | particlemachinegun_parts
+Master_Sight_Charging_Handle:0 | particlemachinegun_parts
+Microgun_Handleold:0 | particlemachinegun_parts
+Microgun_Trigger:0 | particlemachinegun_parts
+parts_LP_Bolt1_LP001:0 | particlemachinegun_parts
+parts_LP_Bolt1_LP002:0 | particlemachinegun_parts
+parts_LP_Bolt1_LP003:0 | particlemachinegun_parts
+parts_LP_Bolt1_LP004:0 | particlemachinegun_parts
+parts_LP_HeadLP:0 | particlemachinegun_parts
+parts_LP_Pipe2_LP:0 | particlemachinegun_parts
+parts_LP_Pipe3_LP:0 | particlemachinegun_parts
+parts_LP_Pipe4_LP:0 | particlemachinegun_parts
+parts_LP_Pipe5_LP:0 | particlemachinegun_parts
+parts_LP_Pipe6_LP:0 | particlemachinegun_parts
+parts_LP_Pipe7_LP:0 | particlemachinegun_parts
+parts_LP_Pipetop_LP001:0 | particlemachinegun_parts
+parts_LP_polySurface8:0 | particlemachinegun_parts
+Switch_LP_parts_LP001:0 | particlemachinegun_parts
+Microgun_Body:0 | particlemachinegun_receiver
+LP_Body2_BODY:0 | particlemachinegun_receiverframe
+Microgun_Barrel:0 | particlemachinegun_standardbarrel
+Microgun_Grip:0 | particlemachinegun_standardgrip
+Microgun_Magazine:0 | particlemachinegun_standardmag
+ReconSight:0 | reconsight
+SpreadNozzle:0 | spreadnozzle
+StabilizingBarrel:0 | stabilizingbarrel
+stock:0 | tacticalgrip
+TacticalGrip:0 | tacticalgrip
+TacticalMag:0 | tacticalmag

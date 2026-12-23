@@ -1,0 +1,34 @@
+# MagStorm: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B26
+MagStorm_Barrel_Clip_L:0 | barrel
+MagStorm_Barrel_Clip_R:0 | barrel
+MagStorm_Barrel_lp_7:0 | barrel
+MagStorm_Locking_Lug_L:0 | barrel
+MagStorm_Locking_Lug_Large_L:0 | barrel
+MagStorm_Locking_Lug_Large_R:0 | barrel
+MagStorm_Locking_Lug_R:0 | barrel
+cover_lp_7:0 | cover
+decal005:0 | decal
+decal1:0 | decal
+decal2:0 | decal
+decal3:0 | decal
+decal4:0 | decal
+decal:0 | decal
+MagStorm_Frame_Muzzle:0 | frame
+Object004:0 | frame
+FrontReceiver:0 | front_receiver
+MagStorm_Receiver_Front_Support_Bars:0 | front_receiver
+MagStorm_Body:0 | grip_part01
+MagStorm_Grip_lp_part02_16:0 | grip_part02
+MagStorm_Grip_lp_part02_3:0 | grip_part02
+MagStorm_Grip_lp_part02_55:0 | grip_part02
+group2_MagStorm_Handle_lp_11:0 | handle
+MagStorm_Handle_Base:0 | handle
+MagStorm_Handle_Main:0 | handle
+MagStorm_Magazine_lp_:0 | magazine
+MagPulse_PowerScreen_MagLogo:0 | magpulse_magpowerlabel
+MagPulse_PowerScreen_ChargeIndicator:0 | magpulse_powerindicator

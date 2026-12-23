@@ -1,0 +1,63 @@
+# Microgun: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B27
+Decal010:0 | decals
+Decal011:0 | decals
+Decal1:0 | decals
+Decal2:0 | decals
+Decal3:0 | decals
+Decal4:0 | decals
+Decal5:0 | decals
+Decal6:0 | decals
+Decal7:0 | decals
+Decal:0 | decals
+MASTER_Extra01_E_Base:0 | extea01
+MASTER_Extra01_E_Screws1:0 | extea01
+MASTER_Extra01_E_Screws2:0 | extea01
+Microgun_Barrel:0 | extea01
+Master_Front_B001:0 | front
+Master_Front_C001:0 | front
+Master_Front_E001:0 | front
+MASTER_Grip_Top001:0 | grip
+MASTER_Grip_Trigger_Guard001:0 | grip
+Microgun_Grip:0 | grip
+Microgun_Tactical:0 | grip
+Microgun_Trigger:0 | grip
+Microgun_Body:0 | microgun_barrel
+Microgun_Handle:0 | microgun_barrel
+Object002:0 | microgun_barrel
+Ammo001:1 | microgun_extra01
+Ammo002:1 | microgun_extra01
+Ammo003:1 | microgun_extra01
+Ammo004:1 | microgun_extra01
+Ammo005:1 | microgun_extra01
+Ammo006:1 | microgun_extra01
+Ammo007:1 | microgun_extra01
+Extra01:0 | microgun_extra01
+Microgun_Belt_skinned:0 | microgun_extra01
+Microgun_Belt_skinned:1 | microgun_extra01
+Microgun_Receiver_Cover:0 | microgun_extra01
+Microgun_MCover:0 | microgun_receiver
+Receiver:0 | microgun_receiver
+MAG1:0 | mircrogun_magazine
+Mag2:0 | mircrogun_magazine
+Microgun_Ammo:0 | mircrogun_magazine
+Microgun_Magazine:0 | mircrogun_magazine
+Mods_Grip001:0 | mods_grip
+Mods_MagLarge:0 | mods_largemag
+Mods_LaserSight:0 | mods_lasersight
+Mods_Barrel_Long:0 | mods_longbarrel
+Mods_Stabilizing_Barrel:0 | mods_stablizingbarrel
+Mods_Supressor:0 | mods_supressor
+MASTER_Receiver_C001:0 | receiver
+MASTER_Receiver_D001:0 | receiver
+MASTER_Receiver_Panel_A001:0 | receiver
+MASTER_Receiver_Panel_C001:0 | receiver
+MASTER_Receiver_Rail_Top001:0 | receiver
+MASTER_Receiver_Rail_Top002:0 | receiver
+MASTER_Receiver_Support001:0 | receiver
+Master_Sight_Charging_Handle:0 | sight
+MASTER_Stock_Grip001:0 | stock

@@ -1,0 +1,47 @@
+# Dogfight: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_T06
+Dogfight_Barrel_Long:0 | dogfight_barrel_long
+Dogfight_Barrel_Long_Decals01:0 | dogfight_decals
+Dogfight_Barrel_Long_Decals02:0 | dogfight_decals
+Dogfight_Decals_Receiver_01:0 | dogfight_decals
+Dogfight_Decals_Receiver_02:0 | dogfight_decals
+Dogfight_Decals_Receiver_03:0 | dogfight_decals
+Dogfight_Grip_Standard_Decals:0 | dogfight_decals
+Dogfight_Magazine_Large_Decals_004:0 | dogfight_decals
+Dogfight_Magazine_Large_Decals_005:0 | dogfight_decals
+Dogfight_Magazine_Large_Decals_006:0 | dogfight_decals
+Dogfight_Magazine_Small_Decals_007:0 | dogfight_decals
+Dogfight_Magazine_Small_Decals_008:0 | dogfight_decals
+Dogfight_Magazine_Small_Decals_009:0 | dogfight_decals
+Dogfight_Magazine_Standard_Decals_01:0 | dogfight_decals
+Dogfight_Magazine_Standard_Decals_02:0 | dogfight_decals
+Dogfight_Magazine_Standard_Decals_03:0 | dogfight_decals
+Dogfight_Optics_ReconScope_Decals:0 | dogfight_decals
+Dogfight_Optics_ShortScope_Decals001:0 | dogfight_decals
+Dogfight_Foregrip_Stabilizing:0 | dogfight_grip_ergonomic
+Dogfight_Foregrip_Tactical:0 | dogfight_grip_ergonomic
+Dogfight_Grip_Stabilizing:0 | dogfight_grip_stabilizing
+Dogfight_Grip_Standard:0 | dogfight_grip_standard
+Dogfight_Grip_Tactical:0 | dogfight_grip_tactical
+Dogfight_Laser_LaserSight:0 | dogfight_laser_lasersight
+Dogfight_Mag_Large:0 | dogfight_mag_large
+Dogfight_Mag_Small:0 | dogfight_mag_small
+Dogfight_Mag_Standard:0 | dogfight_mag_standard
+Dogfight_Muzzle_FocalLens:0 | dogfight_muzzle_focallens
+Dogfight_Muzzle_FocusNozzle:0 | dogfight_muzzle_focusnozzle
+Dogfight_Muzzle_StealthLasers:0 | dogfight_muzzle_stealthlaser
+Dogfight_Optics_IronSights:0 | dogfight_optics_ironsights
+Dogfight_Optics_IronSights_Post:0 | dogfight_optics_ironsights
+Dogfight_Optics_MediumScope:0 | dogfight_optics_mediumscope
+Dogfight_Optics_ReconScope:0 | dogfight_optics_reconscope
+Dogfight_Optics_ReflexSight:0 | dogfight_optics_reflexsight
+Dogfight_Optics_ShortScope:0 | dogfight_optics_shortscope
+Dogfight_Barrel_Standard:0 | dogfight_receiver
+Dogfight_Foregrip_Standard:0 | dogfight_receiver
+Dogfight_Receiver:0 | dogfight_receiver
+Dogfight_Receiver_MagRelease:0 | dogfight_receiver
+Dogfight_Trigger:0 | dogfight_receiver

@@ -1,0 +1,26 @@
+# Cutter: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B09
+LaserCutter_Body:0 | lasercutter
+BatteryScrews:0 | lasercutter_battery
+Object001:0 | lasercutter_battery
+HexNuts:1 | lasercutter_bits
+LaserCutter_Body:1 | lasercutter_bits
+R_LaserCutter_BatteryMag1Cage_Low:0 | lasercutter_bits
+R_LaserCutter_BatteryMag2CageDoor_Low:0 | lasercutter_bits
+R_LaserCutter_DoorCover1_Low:1 | lasercutter_bits
+R_LaserCutter_DoorCover2_Low:0 | lasercutter_bits
+R_LaserCutter_DoorCover3_Low:0 | lasercutter_bits
+R_LaserCutter_GripFront_Low:0 | lasercutter_bits
+R_LaserCutter_HandleLink1:0 | lasercutter_bits
+R_LaserCutter_HandleLink2:0 | lasercutter_bits
+R_LaserCutter_Lens1_Low:0 | lasercutter_bits
+R_LaserCutter_Lens2_Low:0 | lasercutter_bits
+R_LaserCutter_Lens3_Low:0 | lasercutter_bits
+R_LaserCutter_SlingRing_Low:0 | lasercutter_bits
+R_LaserCutter_Trigger_Low:0 | lasercutter_bits
+LaserCutter_Body:2 | lasercutter_decals
+R_LaserCutter_DoorCover1_Low:2 | lasercutter_decals

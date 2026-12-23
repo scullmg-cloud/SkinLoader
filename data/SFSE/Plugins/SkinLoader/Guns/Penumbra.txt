@@ -1,0 +1,31 @@
+# Penumbra: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_S02
+Optics_ReflexSight_Decals:0 | novalight_decals
+ParticleRocketLauncher_AmmoProjectile_Magazine:0 | particlerocketlauncher_ammoprojectile
+ParticleRocketLauncher_AmmoProjectileFollower:0 | particlerocketlauncher_ammoprojectile
+ParticleRocketLauncher_Grip_Standard:0 | particlerocketlauncher_grips
+ParticleRocketLauncher_Grip_Tactical:0 | particlerocketlauncher_grips
+ParticleRocketLauncher_Laser_LaserSight:0 | particlerocketlauncher_lasersight
+ParticleRocketLauncher_Barrel_Standard:0 | particlerocketlauncher_mainreceiver
+ParticleRocketLauncher_ChargingHandle:0 | particlerocketlauncher_mainreceiver
+ParticleRocketLauncher_Grip_Standard:1 | particlerocketlauncher_mainreceiver
+ParticleRocketLauncher_Grip_Tactical:1 | particlerocketlauncher_mainreceiver
+ParticleRocketLauncher_Muzzle_Compensator:0 | particlerocketlauncher_mainreceiver
+ParticleRocketLauncher_Muzzle_Standard:0 | particlerocketlauncher_mainreceiver
+ParticleRocketLauncher_Optics_IronsightRear:0 | particlerocketlauncher_mainreceiver
+ParticleRocketLauncher_Optics_ReflexSight:0 | particlerocketlauncher_mainreceiver
+ParticleRocketLauncher_Optics_ShortScope:0 | particlerocketlauncher_mainreceiver
+ParticleRocketLauncher_ReceiverBottom:0 | particlerocketlauncher_mainreceiver
+ParticleRocketLauncher_ReceiverTop:0 | particlerocketlauncher_mainreceiver
+ParticleRocketLauncher_Trigger:0 | particlerocketlauncher_mainreceiver
+ParticleRocketLauncher_Barrel_Fluted:0 | particlerocketlauncher_muzzlesbarrels
+ParticleRocketLauncher_Barrel_Long:0 | particlerocketlauncher_muzzlesbarrels
+ParticleRocketLauncher_Barrel_Stabilizing:0 | particlerocketlauncher_muzzlesbarrels
+ParticleRocketLauncher_Muzzle_Brake:0 | particlerocketlauncher_muzzlesbarrels
+ParticleRocketLauncher_Muzzle_Compensator:1 | particlerocketlauncher_muzzlesbarrels
+ParticleRocketLauncher_Optics_ReflexSight:1 | particlerocketlauncher_optics
+ParticleRocketLauncher_Optics_ShortScope:1 | particlerocketlauncher_optics

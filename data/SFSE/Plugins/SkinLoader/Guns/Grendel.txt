@@ -1,0 +1,49 @@
+# Grendel: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B13
+Bullpup_BarrelTech_Extention:0 | beowulf_barrel
+Bullpup_BarrelStabilized_Extention:1 | beowulf_barrellong
+Bullpup_Muzzle_TechBrake:1 | beowulf_muzzlebrake
+Bullpup_Barrel_Low:0 | bullpup_barrel
+Bullpup_GripBaseFramePin_Low:1 | bullpup_grip
+Bullpup_SlabBarrel_Low:0 | bullpup_slabbarrel
+Bullpup_Muzzle_Comp:0 | eon_compensator
+Bullpup_BarrelLong:0 | grendel_barrel
+Bullpup_BarrelShort:0 | grendel_barrel
+Bullpup_BarrelStabilized:0 | grendel_barrel
+Bullpup_BarrelStandard:0 | grendel_barrel
+Bullpup_BarrelTech:0 | grendel_barrel
+Bullpup_Muzzle_StandardBrake:0 | grendel_barrel
+AmmoPlus:0 | grendel_decals
+Barrel_Decals002:0 | grendel_decals
+Barrel_Decals003:0 | grendel_decals
+Barrel_Decals:0 | grendel_decals
+Bullpup_Decals:0 | grendel_decals
+Bullpup_Mag_Decals:0 | grendel_decals
+Magwell_Decal:0 | grendel_decals
+Bullpup_Grip:0 | grendel_grip
+Bullpup_GripTac:0 | grendel_griptac
+Bullpup_Sights_Iron:0 | grendel_ironsights
+Bullpup_LightLaser_Low:0 | grendel_lightlaser
+LaserLight_Decals:0 | grendel_lightlaser_decals
+R_Bullpup_MagSolid_Low:0 | grendel_mag
+Bullpup_Receiver_Low:1 | grendel_receiver_lower
+R_Bullpup_Safety_Low:1 | grendel_receiver_lower
+R_Bullpup_Trigger_Low:1 | grendel_receiver_lower
+Bullpup_Receiver_Low:0 | grendel_receiver_upper
+R_Bullpup_ChargingHandle_Low:0 | grendel_receiver_upper
+R_Bullpup_MagBracket_Low:0 | grendel_receiver_upper
+R_Bullpup_MagDoor_Low:0 | grendel_receiver_upper
+R_Bullpup_MagLid_Low:0 | grendel_receiver_upper
+R_Bullpup_SlingRing_Low_2:0 | grendel_receiver_upper
+R_Bullpup_SlingRing_Low_3:0 | grendel_receiver_upper
+Bullpup_ScopeBody_Low:0 | grendel_scope
+Bullpup_Mag_Decals_2:0 | grendel_scopedecals
+Scope_Decals:0 | grendel_scopedecals
+Bullpup_Muzzle_Suppressor:0 | grendel_slabbarrel
+Scope_Tritium:0 | grendel_tritium
+Tritium:0 | grendel_tritium
+Grendel_ReflexSight:1 | shotty_reflexsight

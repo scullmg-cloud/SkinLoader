@@ -1,0 +1,47 @@
+# Shotty: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B39
+12GShell_Cup002:0 | 12gshotshell
+12GShell_Cup003:0 | 12gshotshell
+12GShell_Cup004:0 | 12gshotshell
+12GShell_Cup005:0 | 12gshotshell
+12GShell_Cup006:0 | 12gshotshell
+12GShell_Cup007:0 | 12gshotshell
+12GShell_Cup008:0 | 12gshotshell
+12GShell_Cup009:0 | 12gshotshell
+Shotty_Shotshell:0 | 12gshotshell
+Shotty_Shotshell_2:0 | 12gshotshell
+Shotty_Barrel:1 | shotty_barrel
+Shotty_BarrelLong:0 | shotty_barrellong
+Shotty_Compensator:1 | shotty_compensator
+Decals_Mag001:0 | shotty_decals
+Decals_Mag002:0 | shotty_decals
+Decals_Mag003:0 | shotty_decals
+Decals_Mag:0 | shotty_decals
+Decals_Shotty:0 | shotty_decals
+Shotty_Body:2 | shotty_grip
+Shotty_Grip:0 | shotty_grip
+Shotty_Trigger:1 | shotty_grip
+Shotty_GripTactical:1 | shotty_griptactical
+Shotty_GasPortLaser:1 | shotty_laser
+Shotty_Follower:0 | shotty_magextended
+Shotty_MagExtended:0 | shotty_magextended
+Shotty_Follower:0 | shotty_maglarge
+Shotty_MagLarge:0 | shotty_maglarge
+Shotty_Follower:0 | shotty_magstandard
+Shotty_Magazine:1 | shotty_magstandard
+Shotty_Follower:0 | shotty_magxl
+Shotty_MagXL:0 | shotty_magxl
+Shotty_MuzzleBrake:1 | shotty_muzzlebrake
+Object001:1 | shotty_receiver
+Shotty_BCG:1 | shotty_receiver
+Shotty_Body:1 | shotty_receiver
+Shotty_CH_2:1 | shotty_receiver
+Shotty_Selector:0 | shotty_receiver
+Shotty_Sling_Ring:1 | shotty_receiver
+Shotty_Sling_Swivel:1 | shotty_receiver
+Shotty_ReflexSight:1 | shotty_reflexsight
+Shotty_LongSuppressor:1 | shotty_suppressor2

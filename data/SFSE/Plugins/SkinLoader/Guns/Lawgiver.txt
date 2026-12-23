@@ -1,0 +1,34 @@
+# Lawgiver: which texture set goes on which part of the gun.
+# gun part | texture set
+# A texture set is the start of a file name: receiver means receiver_color.dds, receiver_normal.dds,
+# receiver_metal.dds, receiver_rough.dds, receiver_opacity.dds and receiver_emissive.dds.
+# The @slots line is for the plugin. Leave it as it is.
+@slots | SKLD_B19
+Mods_compensator_low:0 | compendator
+Lawgiver_Body:2 | lawgiver_barrel
+decal1:0 | lawgiver_decals
+decal2:0 | lawgiver_decals
+decal3:0 | lawgiver_decals
+decal4:0 | lawgiver_decals
+decal5:0 | lawgiver_decals
+DECAL6:0 | lawgiver_decals
+Lawgiver_Body:1 | lawgiver_grip
+Lawgiver_Latch_A:0 | lawgiver_grip
+Lawgiver_Latch_B:0 | lawgiver_grip
+Lawgiver_Scope:1 | lawgiver_grip
+Lawgiver_Sight001:1 | lawgiver_grip
+Lawgiver_Sight:1 | lawgiver_grip
+Lawgiver_Trigger:1 | lawgiver_grip
+Lawgiver_Body:3 | lawgiver_receiver
+Lawgiver_Lever:0 | lawgiver_receiver
+Lawgiver_Magazine:3 | lawgiver_receiver
+Mods_LaserSight:0 | lazersight
+Mods_LongBarrel_Cover_Low:0 | longbarrel
+Mods_muzzlebrake_low:0 | muzzlebreak
+Mods_Lawgiver_Shortscope:1 | rail
+Mods_Reconscope:1 | rail
+Mods_Reflexsight:1 | rail
+Mods_Reconscope:0 | reconscope
+Mods_Reflexsight:0 | reflexsight
+Mods_Lawgiver_Shortscope:0 | shortscope
+Mods_Suppressor_low:0 | suppressor
