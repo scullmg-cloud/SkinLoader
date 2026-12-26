@@ -1,0 +1,11 @@
+# Mark I Pack: which texture set goes on which part.
+# In the game: Mark I
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS032
+@outfit | Mark I
+Backpack_Bracket:0 | spacesuit_constellation_backpack
+SpaceSuit_SuitZero_Backpack_GO:0 | spacesuit_suitzero_backpack
+SpaceSuit_SuitZero_Backpack_M:0 | spacesuit_suitzero_backpack

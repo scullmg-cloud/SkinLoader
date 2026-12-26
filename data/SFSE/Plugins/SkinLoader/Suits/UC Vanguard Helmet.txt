@@ -1,0 +1,16 @@
+# UC Vanguard Helmet: which texture set goes on which part.
+# In the game: UC Vanguard Space Helmet
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS094
+@outfit | UC Vanguard
+Flashlight_Generic_Mesh:0 | flashlight_generic
+Spacesuit_UCPilot_Helmet_01_GO:1 | flashlight_generic
+SpaceSuit_FlightCap_01_F:0 | spacesuit_ecliptic_flightcap
+SpaceSuit_FlightCap_01_M:0 | spacesuit_ecliptic_flightcap
+Spacesuit_UCPilot_Helmet_01_GO:3 | spacesuit_ucpilot_decals_01
+Spacesuit_UCPilot_Helmet_Decals_01_M:0 | spacesuit_ucpilot_decals_01
+Spacesuit_UCPilot_Helmet_01_GO:0 | spacesuit_ucpilot_helmet_01
+Spacesuit_UCPilot_Helmet_01_M:0 | spacesuit_ucpilot_helmet_01

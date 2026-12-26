@@ -1,0 +1,9 @@
+# Pirate Survival Pack: which texture set goes on which part.
+# In the game: Pirate Survival
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS052
+Pirate_Backpack_Cloth_GO:0 | pirateset_backpacks_2
+PirateSet_Pirate_Backpack_2:0 | pirateset_backpacks_2

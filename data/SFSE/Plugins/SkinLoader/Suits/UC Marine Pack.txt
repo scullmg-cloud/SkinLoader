@@ -1,0 +1,12 @@
+# UC Marine Pack: which texture set goes on which part.
+# In the game: UC Marine
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS087
+@outfit | UC Marine
+UCMarine_Backpack_GO:0 | spacesuit_ucmarine_backpack_mat
+UCMarine_Backpack_M:0 | spacesuit_ucmarine_backpack_mat
+UCMarine_Backpack_M:1 | spacesuit_ucmarine_decal_01
+UCMarine_Backpack_GO:1 | spacesuit_ucmarine_decal_mat

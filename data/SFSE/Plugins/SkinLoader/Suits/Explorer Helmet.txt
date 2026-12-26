@@ -1,0 +1,12 @@
+# Explorer Helmet: which texture set goes on which part.
+# In the game: Old Earth Space Helmet, Explorer Space Helmet
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS021
+@outfit | Explorer
+SpaceSuit_FlightCap_01_F:0 | spacesuit_ecliptic_flightcap
+SpaceSuit_FlightCap_01_M:0 | spacesuit_ecliptic_flightcap
+SpaceSuit_Explorer_Helmet_01_GO:0 | spacesuit_explorer_helmet_01
+SpaceSuit_Explorer_Helmet_01_M:0 | spacesuit_explorer_helmet_01

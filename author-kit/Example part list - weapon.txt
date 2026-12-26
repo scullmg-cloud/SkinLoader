@@ -1,0 +1,6 @@
+# Night Rifle, from Night Rifles by Jane
+# gun part | texture set
+@slots | SKLD_YOURCODE_01
+NightRifle_Body:0 | nightrifle_receiver
+NightRifle_Trigger:0 | nightrifle_receiver
+NightRifle_Barrel:0 | nightrifle_barrel

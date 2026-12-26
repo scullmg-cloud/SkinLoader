@@ -1,0 +1,40 @@
+# Varuun Suit: which texture set goes on which part.
+# In the game: Va'ruun Spacesuit, Zealot Heavy Assault Spacesuit, Zealot Assault Spacesuit, Zealot Spacesuit, Va'ruun Assault Spacesuit, Va'ruun Heavy Assault Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS100
+@outfit | Varuun
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+SpaceSuit_Varuun_LowerBody_01_F:0 | spacesuit_varuun_lowerbody_01
+SpaceSuit_Varuun_LowerBody_01_M:0 | spacesuit_varuun_lowerbody_01
+Spacesuit_Varuun_LowerBody_02_F:0 | spacesuit_varuun_lowerbody_02
+Spacesuit_Varuun_LowerBody_02_M:0 | spacesuit_varuun_lowerbody_02
+Spacesuit_Varuun_LowerBody_Armor_02_F:0 | spacesuit_varuun_lowerbody_armor_02
+Spacesuit_Varuun_LowerBody_Armor_02_M:0 | spacesuit_varuun_lowerbody_armor_02
+Spacesuit_Varuun_Sleeves_Armor_02_F:0 | spacesuit_varuun_lowerbody_armor_02
+Spacesuit_Varuun_Sleeves_Armor_02_M:0 | spacesuit_varuun_lowerbody_armor_02
+SpaceSuit_Varuun_Sleeves_01_F_1st:0 | spacesuit_varuun_sleeves_01
+SpaceSuit_Varuun_Sleeves_01_F_3rd:0 | spacesuit_varuun_sleeves_01
+SpaceSuit_Varuun_Sleeves_01_M_1st:0 | spacesuit_varuun_sleeves_01
+SpaceSuit_Varuun_Sleeves_01_M_3rd:0 | spacesuit_varuun_sleeves_01
+Spacesuit_Varuun_Sleeves_02_F:0 | spacesuit_varuun_sleeves_02
+Spacesuit_Varuun_Sleeves_02_M:0 | spacesuit_varuun_sleeves_02
+Spacesuit_Varuun_Sleeves_Detachable_02_F:0 | spacesuit_varuun_sleeves_02
+Spacesuit_Varuun_Sleeves_Detachable_02_M:0 | spacesuit_varuun_sleeves_02
+SpaceSuit_Varuun_UpperBody_01_F:0 | spacesuit_varuun_upperbody_01
+SpaceSuit_Varuun_UpperBody_01_F_1st:0 | spacesuit_varuun_upperbody_01
+SpaceSuit_Varuun_UpperBody_01_M:0 | spacesuit_varuun_upperbody_01
+SpaceSuit_Varuun_UpperBody_01_M_1st:0 | spacesuit_varuun_upperbody_01
+Spacesuit_Varuun_UpperBody_02_F:0 | spacesuit_varuun_upperbody_02
+Spacesuit_Varuun_UpperBody_02_F_1st:0 | spacesuit_varuun_upperbody_02
+Spacesuit_Varuun_UpperBody_02_M:0 | spacesuit_varuun_upperbody_02
+Spacesuit_Varuun_UpperBody_02_M_1st:0 | spacesuit_varuun_upperbody_02
+Spacesuit_Varuun_UpperBody_Detachable_02_F:0 | spacesuit_varuun_upperbody_02
+Spacesuit_Varuun_UpperBody_Detachable_02_M:0 | spacesuit_varuun_upperbody_02
+Spacesuit_Varuun_UpperBody_Armor_02_F:0 | spacesuit_varuun_upperbody_armor_02
+Spacesuit_Varuun_UpperBody_Armor_02_M:0 | spacesuit_varuun_upperbody_armor_02

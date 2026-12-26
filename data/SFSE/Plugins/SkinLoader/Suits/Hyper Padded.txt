@@ -1,0 +1,27 @@
+# Hyper Padded: which texture set goes on which part.
+# In the game: Hyper Padded Spacesuit, Hyper Padded, Hyper Padded Space Helmet
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_TS002
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+SpaceSuit_FlightCap_01_F:0 | spacesuit_ecliptic_flightcap
+SpaceSuit_FlightCap_01_M:0 | spacesuit_ecliptic_flightcap
+Spacesuit_HyperPadded_Backpack_GO:0 | spacesuit_hyperpadded_backpack
+Spacesuit_HyperPadded_Backpack_M:0 | spacesuit_hyperpadded_backpack
+Spacesuit_HyperPadded_Helmet_GO:0 | spacesuit_hyperpadded_helmet
+Spacesuit_HyperPadded_Helmet_M:0 | spacesuit_hyperpadded_helmet
+Spacesuit_HyperPadded_LowerBody_F:0 | spacesuit_hyperpadded_lowerbody
+Spacesuit_HyperPadded_LowerBody_M:0 | spacesuit_hyperpadded_lowerbody
+Spacesuit_HyperPadded_Sleeves_F_1st:0 | spacesuit_hyperpadded_sleeves
+Spacesuit_HyperPadded_Sleeves_F_3rd:0 | spacesuit_hyperpadded_sleeves
+Spacesuit_HyperPadded_Sleeves_M_1st:0 | spacesuit_hyperpadded_sleeves
+Spacesuit_HyperPadded_Sleeves_M_3rd:0 | spacesuit_hyperpadded_sleeves
+Spacesuit_HyperPadded_UpperBody_F:0 | spacesuit_hyperpadded_upperbody
+Spacesuit_HyperPadded_UpperBody_F_1st:0 | spacesuit_hyperpadded_upperbody
+Spacesuit_HyperPadded_UpperBody_M:0 | spacesuit_hyperpadded_upperbody
+Spacesuit_HyperPadded_UpperBody_M_1st:0 | spacesuit_hyperpadded_upperbody

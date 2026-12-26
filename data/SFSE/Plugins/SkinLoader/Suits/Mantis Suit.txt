@@ -1,0 +1,20 @@
+# Mantis Suit: which texture set goes on which part.
+# In the game: Mantis Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS030
+@outfit | Mantis
+Gloves03:0 | baseglove3
+Gloves03_LOD1:0 | baseglove3
+Spacesuit_Mantis_F_LowerBody:0 | spacesuit_mantis_lowerbody
+Spacesuit_Mantis_M_LowerBody:0 | spacesuit_mantis_lowerbody
+Spacesuit_Mantis_F_Sleeves_1st:0 | spacesuit_mantis_sleeves
+Spacesuit_Mantis_F_Sleeves_3rd:0 | spacesuit_mantis_sleeves
+Spacesuit_Mantis_M_Sleeves_1st:0 | spacesuit_mantis_sleeves
+Spacesuit_Mantis_M_Sleeves_3rd:0 | spacesuit_mantis_sleeves
+Spacesuit_Mantis_F_UpperBody:0 | spacesuit_mantis_upperbody
+Spacesuit_Mantis_F_UpperBody_1st:0 | spacesuit_mantis_upperbody
+Spacesuit_Mantis_M_UpperBody:0 | spacesuit_mantis_upperbody
+Spacesuit_Mantis_M_UpperBody_1st:0 | spacesuit_mantis_upperbody

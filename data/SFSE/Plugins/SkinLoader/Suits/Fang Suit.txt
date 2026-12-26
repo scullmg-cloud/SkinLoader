@@ -1,0 +1,26 @@
+# Fang Suit: which texture set goes on which part.
+# In the game: Fang's Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_SS003
+@outfit | Fang
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+Spacesuit_Varuun_LowerBody_02_F:0 | spacesuit_varuun_lowerbody_02
+Spacesuit_Varuun_LowerBody_02_M:0 | spacesuit_varuun_lowerbody_02
+Spacesuit_Varuun_LowerBody_Armor_02_F:0 | spacesuit_varuun_lowerbody_armor_02
+Spacesuit_Varuun_LowerBody_Armor_02_M:0 | spacesuit_varuun_lowerbody_armor_02
+Spacesuit_Varuun_Sleeves_Armor_02_F:0 | spacesuit_varuun_lowerbody_armor_02
+Spacesuit_Varuun_Sleeves_Armor_02_M:0 | spacesuit_varuun_lowerbody_armor_02
+Spacesuit_Varuun_Sleeves_02_F:0 | spacesuit_varuun_sleeves_02
+Spacesuit_Varuun_Sleeves_02_M:0 | spacesuit_varuun_sleeves_02
+Spacesuit_Varuun_UpperBody_02_F:0 | spacesuit_varuun_upperbody_02
+Spacesuit_Varuun_UpperBody_02_F_1st:0 | spacesuit_varuun_upperbody_02
+Spacesuit_Varuun_UpperBody_02_M:0 | spacesuit_varuun_upperbody_02
+Spacesuit_Varuun_UpperBody_02_M_1st:0 | spacesuit_varuun_upperbody_02
+Spacesuit_Varuun_UpperBody_Armor_02_F:0 | spacesuit_varuun_upperbody_armor_02
+Spacesuit_Varuun_UpperBody_Armor_02_M:0 | spacesuit_varuun_upperbody_armor_02

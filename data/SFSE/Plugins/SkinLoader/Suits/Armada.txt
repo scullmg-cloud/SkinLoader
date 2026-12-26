@@ -1,0 +1,35 @@
+# Armada: which texture set goes on which part.
+# In the game: Armada Spacesuit, Armada, Armada Space Helmet, Armada Armored Spacesuit, Armada Armored, Armada Armored Space Helmet
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_TS001
+Spacesuit_ArmadaArmored_UpperBodyPatch_F:0 | armadapatch_decal
+Spacesuit_ArmadaArmored_UpperBodyPatch_M:0 | armadapatch_decal
+Spacesuit_Armada_UpperBodyPatch_F:0 | armadapatch_fabric
+SpaceSuit_Armada_UpperBodyPatch_M:0 | armadapatch_fabric
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+SpaceSuit_Armada_Backpack_GO:0 | spacesuit_armada_backpack
+SpaceSuit_Armada_Backpack_M:0 | spacesuit_armada_backpack
+SpaceSuit_Armada_Helmet_GO:0 | spacesuit_armada_helmet
+SpaceSuit_Armada_Helmet_M:0 | spacesuit_armada_helmet
+Spacesuit_Armada_LowerBody_F:0 | spacesuit_armada_lowerbody
+SpaceSuit_Armada_LowerBody_M:0 | spacesuit_armada_lowerbody
+Spacesuit_Armada_Sleeves_F_1st:0 | spacesuit_armada_sleeves
+Spacesuit_Armada_Sleeves_F_3rd:0 | spacesuit_armada_sleeves
+SpaceSuit_Armada_Sleeves_M_1st:0 | spacesuit_armada_sleeves
+SpaceSuit_Armada_Sleeves_M_3rd:0 | spacesuit_armada_sleeves
+Spacesuit_Armada_UpperBody_F:0 | spacesuit_armada_upperbody
+Spacesuit_Armada_UpperBody_F_1st:0 | spacesuit_armada_upperbody
+SpaceSuit_Armada_UpperBody_M:0 | spacesuit_armada_upperbody
+SpaceSuit_Armada_UpperBody_M_1st:0 | spacesuit_armada_upperbody
+Spacesuit_ArmadaArmored_UpperBody_F:0 | spacesuit_armadaarmored_upperbody
+Spacesuit_ArmadaArmored_UpperBody_F_1st:0 | spacesuit_armadaarmored_upperbody
+Spacesuit_ArmadaArmored_UpperBody_M:0 | spacesuit_armadaarmored_upperbody
+Spacesuit_ArmadaArmored_UpperBody_M_1st:0 | spacesuit_armadaarmored_upperbody
+SpaceSuit_FlightCap_01_F:0 | spacesuit_ecliptic_flightcap
+SpaceSuit_FlightCap_01_M:0 | spacesuit_ecliptic_flightcap

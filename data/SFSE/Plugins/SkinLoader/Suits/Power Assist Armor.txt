@@ -1,0 +1,21 @@
+# Power Assist Armor: which texture set goes on which part.
+# In the game: Power Assist Armor Spacesuit, Power Assist Armor Helmet, Power Assist Armor
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_TS003
+Gloves03:0 | baseglove3
+Gloves03_LOD1:0 | baseglove3
+SpaceSuit_PAA_Backpack_GO:0 | spacesuit_powerassistarmor_backpack
+SpaceSuit_PAA_Backpack_M:0 | spacesuit_powerassistarmor_backpack
+SpaceSuit_PAA_Helmet_GO:0 | spacesuit_powerassistarmor_helmet
+SpaceSuit_PAA_Helmet_M:0 | spacesuit_powerassistarmor_helmet
+SpaceSuit_PAA_LowerBody_F:0 | spacesuit_powerassistarmor_lowerbody
+SpaceSuit_PAA_LowerBody_M:0 | spacesuit_powerassistarmor_lowerbody
+SpaceSuit_PAA_Sleeves_F:0 | spacesuit_powerassistarmor_sleeves
+SpaceSuit_PAA_Sleeves_M:0 | spacesuit_powerassistarmor_sleeves
+SpaceSuit_PAA_UpperBody_F:0 | spacesuit_powerassistarmor_upperbody
+SpaceSuit_PAA_UpperBody_F_1st:0 | spacesuit_powerassistarmor_upperbody
+SpaceSuit_PAA_UpperBody_M:0 | spacesuit_powerassistarmor_upperbody
+SpaceSuit_PAA_UpperBody_M_1st:0 | spacesuit_powerassistarmor_upperbody

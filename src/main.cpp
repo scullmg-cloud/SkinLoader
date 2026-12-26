@@ -1,11 +1,11 @@
-// Skin Loader
+// Paint Locker (the files are still named SkinLoader)
 //
 // At game load, reads each pack folder in Data\SFSE\Plugins\SkinLoaderSkins and
-// adds its skins to the weapon workbench, using the empty slots in SkinLoader.esm
-// and, for the DLC guns, "SkinLoader - Terran Armada.esm".
+// adds its skins to the weapon and spacesuit workbenches, using the empty slots in
+// SkinLoader.esm and the two DLC slot files.
 //
-// Each slot is a ready-made skin for one gun, hidden by a recipe condition on a
-// global. To show a skin, the plugin writes its name and textures into a slot and
+// Each slot is a ready-made skin for one gun, or for one piece of a spacesuit,
+// hidden by a recipe condition on a global. To show a skin, the plugin writes its name and textures into a slot and
 // sets that global to 1. It only ever writes to the slot files' own records.
 
 #include "BGSAVMData.h"
@@ -149,11 +149,12 @@ namespace
 		std::vector<SL::Part> parts;
 	};
 
-	// Guns that have slots, by lower-case name.
-	std::map<std::string, Gun> ReadGuns(const std::filesystem::path& a_folder)
+	using Outfits = std::map<std::string, std::vector<std::string>>;
+
+	// Adds the guns or suit pieces that have slots, by lower-case name.
+	void ReadGuns(const std::filesystem::path& a_folder, std::map<std::string, Gun>& a_guns, Outfits& a_outfits)
 	{
-		std::map<std::string, Gun> guns;
-		std::error_code            ec;
+		std::error_code ec;
 		for (std::filesystem::directory_iterator it(a_folder, ec), end; !ec && it != end; it.increment(ec)) {
 			if (!SL::SameText(it->path().extension().string(), ".txt")) {
 				continue;
@@ -161,18 +162,32 @@ namespace
 			const auto name = SL::FileName(it->path().stem());
 			auto       file = SL::ReadGunFile(it->path(), Warn);
 			if (file.slots.empty() || file.parts.empty()) {
-				REX::WARN("{}: the gun file is from an older version or damaged, ignored", name);
+				REX::WARN("{}: its part list is from an older version or damaged, ignored", name);
 				continue;
 			}
 			const auto  editorID = file.slots + "_00";
 			const auto* keyword = RE::TESForm::LookupByEditorID(RE::BSFixedString(editorID.c_str()));
 			if (!keyword) {
-				REX::INFO("{}: no slots loaded for this gun (normal if its DLC slot file isn't installed)", name);
+				REX::INFO("{}: no slots loaded for it (normal if its DLC slot file isn't installed)", name);
 				continue;
 			}
-			guns.emplace(SL::Lower(name), Gun{ keyword->GetFormID(), std::move(file.parts) });
+			a_guns.emplace(SL::Lower(name), Gun{ keyword->GetFormID(), std::move(file.parts) });
+			if (!file.outfit.empty()) {
+				a_outfits[SL::Lower(file.outfit)].push_back(name);
+			}
 		}
-		return guns;
+		for (auto& [outfit, pieces] : a_outfits) {
+			std::sort(pieces.begin(), pieces.end());
+		}
+	}
+
+	std::size_t CountEntries(const SL::Entries& a_entries)
+	{
+		std::size_t count = 0;
+		for (const auto& list : a_entries) {
+			count += list.size();
+		}
+		return count;
 	}
 
 	// Kept with the saves rather than in Data, so a mod manager can't remove it.
@@ -187,20 +202,26 @@ namespace
 		const auto plugins = DataDir() / "SFSE" / "Plugins";
 		auto       skins = SL::ReadPacks(plugins / "SkinLoaderSkins", Warn);
 		if (skins.empty()) {
-			// Carry on: guns may still be wearing skins from packs that were removed.
+			// Carry on: guns and suits may still be wearing skins from packs that were removed.
 			REX::INFO("No skins found in {}", (plugins / "SkinLoaderSkins").string());
 		}
 
-		const auto guns = ReadGuns(plugins / "SkinLoader" / "Guns");
+		std::map<std::string, Gun> guns;
+		Outfits                    outfits;
+		ReadGuns(plugins / "SkinLoader" / "Guns", guns, outfits);
+		ReadGuns(plugins / "SkinLoader" / "Suits", guns, outfits);
 		if (guns.empty()) {
-			REX::ERROR("No guns found. Check that SkinLoader.esm is enabled and the SkinLoader\\Guns folder is installed.");
+			REX::ERROR("No guns or suits found. Check that SkinLoader.esm is enabled and the SkinLoader\\Guns and SkinLoader\\Suits folders are installed.");
 			return;
 		}
+		skins = SL::ExpandOutfits(skins, outfits, [&](const SL::Skin& a_skin) {
+			return CountEntries(SL::MatchTextures(guns.at(SL::Lower(a_skin.gun)).parts, a_skin.folder, DataDir())) > 0;
+		}, Warn);
 		std::erase_if(skins, [&](const SL::Skin& a_skin) {
 			if (guns.contains(SL::Lower(a_skin.gun))) {
 				return false;
 			}
-			REX::WARN("{}: '{}' is for '{}', which isn't a known gun or has no slot file loaded, skipped", a_skin.pack, a_skin.name, a_skin.gun);
+			REX::WARN("{}: '{}' is for '{}', which isn't a known gun or suit, or has no slot file loaded, skipped", a_skin.pack, a_skin.name, a_skin.gun);
 			return true;
 		});
 
@@ -227,10 +248,7 @@ namespace
 			}
 			const auto& gun = guns.at(SL::Lower(skin.gun));
 			const auto  entries = SL::MatchTextures(gun.parts, skin.folder, DataDir());
-			std::size_t count = 0;
-			for (const auto& list : entries) {
-				count += list.size();
-			}
+			const auto  count = CountEntries(entries);
 			if (count == 0) {
 				REX::WARN("{}: '{}' has no matching textures in {}, skipped", skin.pack, skin.name, skin.folder);
 				continue;
@@ -271,6 +289,6 @@ SFSE_PLUGIN_LOAD(const SFSE::LoadInterface* a_sfse)
 		return false;
 	}
 
-	REX::INFO("Skin Loader loaded");
+	REX::INFO("Paint Locker (SkinLoader) loaded");
 	return true;
 }

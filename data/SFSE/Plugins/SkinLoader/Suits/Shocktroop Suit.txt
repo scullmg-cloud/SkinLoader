@@ -1,0 +1,30 @@
+# Shocktroop Suit: which texture set goes on which part.
+# In the game: Cydonia Spacesuit, Shocktroop Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS058
+@outfit | Shocktroop
+Gloves_F_02:0 | baseglove2(variant)
+Gloves_F_02_LOD1:0 | baseglove2(variant)
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+Gloves:0 | basegloves2
+Gloves_LOD1:0 | basegloves2
+Spacesuit_Assault_Decals_01_F:0 | spacesuit_assault_decals_01
+Spacesuit_Assault_Decals_01_F_1st:0 | spacesuit_assault_decals_01
+Spacesuit_Assault_Decals_01_M:0 | spacesuit_assault_decals_01
+Spacesuit_Assault_Decals_01_M_1st:0 | spacesuit_assault_decals_01
+Spacesuit_Assault_LowerBody_01_F:0 | spacesuit_assault_lowerbody_01
+Spacesuit_Assault_LowerBody_01_M:0 | spacesuit_assault_lowerbody_01
+Spacesuit_Assault_Sleeves_01_F:0 | spacesuit_assault_sleeves_01
+Spacesuit_Assault_Sleeves_01_F_1st:0 | spacesuit_assault_sleeves_01
+Spacesuit_Assault_Sleeves_01_M:0 | spacesuit_assault_sleeves_01
+Spacesuit_Assault_Sleeves_01_M_1st:0 | spacesuit_assault_sleeves_01
+Spacesuit_Assault_UpperBody_01_F:0 | spacesuit_assault_upperbody_01
+Spacesuit_Assault_UpperBody_01_F_1st:0 | spacesuit_assault_upperbody_01
+Spacesuit_Assault_UpperBody_01_M:0 | spacesuit_assault_upperbody_01
+Spacesuit_Assault_UpperBody_01_M_1st:0 | spacesuit_assault_upperbody_01

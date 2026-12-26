@@ -1,0 +1,9 @@
+# High School Backpack: which texture set goes on which part.
+# In the game: High School Backpack
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS027
+SpaceSuit_GroundCrew_01_Backpack_GO:0 | spacesuit_groundcrew_backpack
+SpaceSuit_GroundCrew_01_Backpack_M:0 | spacesuit_groundcrew_backpack

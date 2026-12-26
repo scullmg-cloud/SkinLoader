@@ -1,0 +1,8 @@
+# Night Suit, from Night Suits by Jane
+# part | texture set
+@slots | SKLD_YOURCODE_A1
+NightSuit_Helmet_M:0 | nightsuit_helmet
+NightSuit_UpperBody_M:0 | nightsuit_upperbody
+NightSuit_UpperBody_F:0 | nightsuit_upperbody
+NightSuit_Gloves_M:0 | nightsuit_gloves
+NightSuit_Helmet_GO:0 | nightsuit_helmet

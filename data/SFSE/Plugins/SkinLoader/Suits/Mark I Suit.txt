@@ -1,0 +1,24 @@
+# Mark I Suit: which texture set goes on which part.
+# In the game: Mark I Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS033
+@outfit | Mark I
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+SpaceSuit_SuitZero_ChronoWatch_F:0 | chronomark_for_spacesuit
+SpaceSuit_SuitZero_ChronoWatch_M:0 | chronomark_for_spacesuit
+Body_Bracket_F:0 | spacesuit_constellation_upperbody
+Body_Bracket_M:0 | spacesuit_constellation_upperbody
+SpaceSuit_SuitZero_Body_F:0 | spacesuit_suitzero_body
+SpaceSuit_SuitZero_Body_F_1st:0 | spacesuit_suitzero_body
+SpaceSuit_SuitZero_Body_M:0 | spacesuit_suitzero_body
+SpaceSuit_SuitZero_Body_M_1st:0 | spacesuit_suitzero_body
+SpaceSuit_SuitZero_Sleeves_F:0 | spacesuit_suitzero_gloves
+SpaceSuit_SuitZero_Sleeves_F_1st:0 | spacesuit_suitzero_gloves
+SpaceSuit_SuitZero_Sleeves_M:0 | spacesuit_suitzero_gloves
+SpaceSuit_SuitZero_Sleeves_M_1st:0 | spacesuit_suitzero_gloves

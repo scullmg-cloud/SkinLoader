@@ -1,0 +1,12 @@
+# Mercenary Pack: which texture set goes on which part.
+# In the game: Mercenary
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS035
+@outfit | Mercenary
+Spacesuit_Mercenary_Backpack_01_GO:0 | spacesuit_mercenary_backpack_01
+Spacesuit_Mercenary_Backpack_01_M:0 | spacesuit_mercenary_backpack_01
+Spacesuit_Mercenary_Backpack_Decals_01_M001:0 | spacesuit_mercenary_backpack_decals_01
+Spacesuit_Mercenary_Backpack_Decals_01_M:0 | spacesuit_mercenary_backpack_decals_01

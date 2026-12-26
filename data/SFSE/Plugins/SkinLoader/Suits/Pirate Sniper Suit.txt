@@ -1,0 +1,39 @@
+# Pirate Sniper Suit: which texture set goes on which part.
+# In the game: Pirate Sniper Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS051
+@outfit | Pirate Sniper
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+PirateSet_Sniper_Misc_2_F:2 | body_material
+PirateSet_Sniper_Misc_2_M:2 | body_material
+PirateSet_Sniper_Upper_F_1st:5 | body_material
+PirateSet_Sniper_Upper_M_1st:2 | body_material
+PirateSet_Sniper_Lower_F:3 | lower_body_material
+PirateSet_Sniper_Lower_M:3 | lower_body_material
+PirateSet_Sniper_Upper_F_1st:3 | lower_body_material
+PirateSet_Sniper_Upper_M_1st:3 | lower_body_material
+PirateSet_Sniper_Upper_F_1st:8 | pirateset_helmets_02
+PirateSet_Sniper_Upper_M_1st:5 | pirateset_helmets_02
+PirateSet_Sniper_Sleeves_1st_F:0 | sleeves_lod0
+PirateSet_Sniper_Sleeves_1st_M:0 | sleeves_lod0
+PirateSet_Sniper_Sleeves_3rd_F:0 | sleeves_lod0
+PirateSet_Sniper_Sleeves_3rd_M:0 | sleeves_lod0
+PirateSet_Sniper_Upper_F_1st:6 | sleeves_lod0
+PirateSet_Sniper_Upper_M_1st:6 | sleeves_lod0
+PirateSet_Sniper_Misc_1_F:1 | upper_body
+PirateSet_Sniper_Misc_1_M:1 | upper_body
+PirateSet_Sniper_Sleeves_1st_M:2 | upper_body
+PirateSet_Sniper_Upper_F_1st:1 | upper_body
+PirateSet_Sniper_Upper_M_1st:1 | upper_body
+PirateSet_Sniper_Sleeves_1st_M:1 | upper_body_material
+PirateSet_Sniper_Upper_F:0 | upper_body_material
+PirateSet_Sniper_Upper_F_1st:0 | upper_body_material
+PirateSet_Sniper_Upper_F_1st:7 | upper_body_material
+PirateSet_Sniper_Upper_M:0 | upper_body_material
+PirateSet_Sniper_Upper_M_1st:0 | upper_body_material

@@ -1,0 +1,20 @@
+# Pirate Charger Helmet: which texture set goes on which part.
+# In the game: Pirate Charger Space Helmet
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS045
+@outfit | Pirate Charger
+ChargerHelmet_GO:2 | pirateset_helmets_02
+PirateSet_Charger_Helmet_M:2 | pirateset_helmets_02
+ChargerHelmet_GO:0 | pirateset_helmets_03
+PirateSet_Charger_Helmet_M:0 | pirateset_helmets_03
+PirateSet_Charger_Helmet_M:3 | pirateset_helmets_04
+ChargerHelmet_GO:1 | pirateset_helmets_07
+PirateSet_Charger_Helmet_M:1 | pirateset_helmets_07
+Charger_Helmet_Decal_GO:0 | pirateset_helmets_07_decal
+PirateSet_Charger_Helmet_Decals_M:0 | pirateset_helmets_07_decal
+PirateSet_Charger_Helmet_M:4 | piratesuitlight
+SpaceSuit_FlightCap_01_F:0 | spacesuit_ecliptic_flightcap
+SpaceSuit_FlightCap_01_M:0 | spacesuit_ecliptic_flightcap

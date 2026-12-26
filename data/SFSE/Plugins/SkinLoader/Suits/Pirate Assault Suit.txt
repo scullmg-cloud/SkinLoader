@@ -1,0 +1,34 @@
+# Pirate Assault Suit: which texture set goes on which part.
+# In the game: Pirate Assault Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS044
+@outfit | Pirate Assault
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+PirateSet_Assault_Misc_3_M:4 | body_material
+PirateSet_Assault_Upper_F_1st:6 | body_material
+PirateSet_Assault_Upper_M_1st:4 | body_material
+SpaceSuit_Assault_Misc_3_F:6 | body_material
+PirateSet_Assault_Misc_1_F:1 | lower_body
+PirateSet_Assault_Misc_1_M:1 | lower_body
+PirateSet_Assault_Upper_F_1st:1 | lower_body
+PirateSet_Assault_Upper_M_1st:1 | lower_body
+PirateSet_Assault_Lower_M:3 | lower_body_material
+SpaceSuit_Assault_Lower_F:3 | lower_body_material
+PirateSet_Assault_Misc_2_F:2 | pirateset_helmets_06
+PirateSet_Assault_Misc_2_M:2 | pirateset_helmets_06
+AssaultSleeves_F_1st:0 | sleeves_lod0
+PirateSet_Assault_Sleeves_1st_F:0 | sleeves_lod0
+PirateSet_Assault_Sleeves_1st_M:0 | sleeves_lod0
+PirateSet_Assault_Sleeves_3rd_F:0 | sleeves_lod0
+PirateSet_Assault_Sleeves_3rd_M:0 | sleeves_lod0
+PirateSet_Assault_Upper_F:0 | upper_body
+PirateSet_Assault_Upper_F_1st:0 | upper_body
+PirateSet_Assault_Upper_F_1st:5 | upper_body
+PirateSet_Assault_Upper_M:0 | upper_body
+PirateSet_Assault_Upper_M_1st:0 | upper_body

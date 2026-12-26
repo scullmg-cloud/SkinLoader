@@ -1,0 +1,21 @@
+# Pirate Assault Helmet: which texture set goes on which part.
+# In the game: Pirate Assault Space Helmet
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS043
+@outfit | Pirate Assault
+AssaultHelmet_GO:3 | pirateset_helmets_02
+PirateSet_Assault_Helmet_M:3 | pirateset_helmets_02
+AssaultHelmet_GO:1 | pirateset_helmets_03
+PirateSet_Assault_Helmet_M:1 | pirateset_helmets_03
+PirateSet_Assault_Helmet_M:4 | pirateset_helmets_04
+AssaultHelmet_GO:0 | pirateset_helmets_06
+PirateSet_Assault_Helmet_M:0 | pirateset_helmets_06
+AssaultHelmet_GO:2 | pirateset_helmets_08
+PirateSet_Assault_Helmet_M:2 | pirateset_helmets_08
+PirateSet_Assault_Helmet_M:10 | piratesuitlight
+PirateSet_Assault_Helmet_M:5 | piratesuitlight
+SpaceSuit_FlightCap_01_F:0 | spacesuit_ecliptic_flightcap
+SpaceSuit_FlightCap_01_M:0 | spacesuit_ecliptic_flightcap

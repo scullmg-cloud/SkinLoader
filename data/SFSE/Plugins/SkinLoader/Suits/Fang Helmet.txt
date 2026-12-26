@@ -1,0 +1,12 @@
+# Fang Helmet: which texture set goes on which part.
+# In the game: Fang's Helmet
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_SS001
+@outfit | Fang
+SpaceSuit_FlightCap_01_F:0 | spacesuit_ecliptic_flightcap
+SpaceSuit_FlightCap_01_M:0 | spacesuit_ecliptic_flightcap
+Spacesuit_Varuun_Helmet_02_GO:0 | spacesuit_varuun_helmet_02
+Spacesuit_Varuun_Helmet_02_M:0 | spacesuit_varuun_helmet_02

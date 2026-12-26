@@ -1,0 +1,10 @@
+# Mantis Helmet: which texture set goes on which part.
+# In the game: Mantis Space Helmet
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS028
+@outfit | Mantis
+Spacesuit_Mantis_M_Helmet:0 | spacesuit_mantis_helmet
+Spacesuit_Mantis_M_Helmet_GO:0 | spacesuit_mantis_helmet

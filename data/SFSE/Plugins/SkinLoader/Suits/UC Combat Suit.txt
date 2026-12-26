@@ -1,0 +1,38 @@
+# UC Combat Suit: which texture set goes on which part.
+# In the game: UC Sec Combat Spacesuit, UC Combat Spacesuit, SysDef Combat Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS085
+@outfit | UC Combat
+UCMarine_Padding_B_F:0 | spacesuit_ucmarine_armor_mat
+UCMarine_Padding_B_F_1st:0 | spacesuit_ucmarine_armor_mat
+UCMarine_Padding_B_M:0 | spacesuit_ucmarine_armor_mat
+UCMarine_Padding_B_M_1st:0 | spacesuit_ucmarine_armor_mat
+UCMarine_Padding_B_Sleeves_F:2 | spacesuit_ucmarine_armor_sleeves_mat
+UCMarine_Padding_B_Sleeves_F_1st:2 | spacesuit_ucmarine_armor_sleeves_mat
+UCMarine_Padding_B_Sleeves_M:2 | spacesuit_ucmarine_armor_sleeves_mat
+UCMarine_Padding_B_Sleeves_M_1st:2 | spacesuit_ucmarine_armor_sleeves_mat
+UCMarine_Sleeve_A_F_1st:0 | spacesuit_ucmarine_armor_sleeves_mat
+UCMarine_Sleeve_A_F_3rd:0 | spacesuit_ucmarine_armor_sleeves_mat
+UCMarine_Sleeve_A_M_1st:0 | spacesuit_ucmarine_armor_sleeves_mat
+UCMarine_Sleeve_A_M_3rd:0 | spacesuit_ucmarine_armor_sleeves_mat
+UCMarine_Padding_B_Decals_F:0 | spacesuit_ucmarine_decal_01
+UCMarine_Padding_B_Decals_F_1st:0 | spacesuit_ucmarine_decal_01
+UCMarine_Padding_B_Decals_M:0 | spacesuit_ucmarine_decal_01
+UCMarine_Padding_B_Decals_M_1st:0 | spacesuit_ucmarine_decal_01
+UCMarine_Glove_F:0 | spacesuit_ucmarine_decal_mat
+UCMarine_Glove_F_1st:0 | spacesuit_ucmarine_decal_mat
+UCMarine_Glove_M:0 | spacesuit_ucmarine_decal_mat
+UCMarine_Glove_M_1st:0 | spacesuit_ucmarine_decal_mat
+UCMarine_Glove_F:1 | spacesuit_ucmarine_hands_mat
+UCMarine_Glove_F_1st:1 | spacesuit_ucmarine_hands_mat
+UCMarine_Glove_M:1 | spacesuit_ucmarine_hands_mat
+UCMarine_Glove_M_1st:1 | spacesuit_ucmarine_hands_mat
+UCMarine_LowerBody_A_F:1 | spacesuit_ucmarine_legs_mat
+UCMarine_LowerBody_A_M:1 | spacesuit_ucmarine_legs_mat
+UCMarine_UpperBody_A_F:2 | spacesuit_ucmarine_torso_mat
+UCMarine_UpperBody_A_F_1st:2 | spacesuit_ucmarine_torso_mat
+UCMarine_UpperBody_A_M:2 | spacesuit_ucmarine_torso_mat
+UCMarine_UpperBody_A_M_1st:2 | spacesuit_ucmarine_torso_mat

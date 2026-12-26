@@ -1,0 +1,12 @@
+# Deep Mining Helmet: which texture set goes on which part.
+# In the game: Deimos Space Helmet, Deep Mining Space Helmet, Deepcore Space Helmet, Va'ruun Mining Space Helmet
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS009
+@outfit | Deep Mining
+SpaceSuit_FlightCap_01_F:0 | spacesuit_ecliptic_flightcap
+SpaceSuit_FlightCap_01_M:0 | spacesuit_ecliptic_flightcap
+SSMiner_Helmet_GO:0 | spacesuit_miner_helmet_teal
+SSMiner_Helmet_M:0 | spacesuit_miner_helmet_teal

@@ -1,0 +1,24 @@
+# Deep Recon Suit: which texture set goes on which part.
+# In the game: Peacemaker Spacesuit, Deep Recon Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS014
+@outfit | Deep Recon
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+SpaceSuit_Recon_LowerBody_01_F:0 | spacesuit_recon_lowerbody_01
+SpaceSuit_Recon_LowerBody_01_M:0 | spacesuit_recon_lowerbody_01
+SpaceSuit_Recon_Sleeves_01_F:0 | spacesuit_recon_sleeves_01
+SpaceSuit_Recon_Sleeves_01_F_1st:0 | spacesuit_recon_sleeves_01
+SpaceSuit_Recon_Sleeves_01_M:0 | spacesuit_recon_sleeves_01
+SpaceSuit_Recon_Sleeves_01_M_1st:0 | spacesuit_recon_sleeves_01
+SpaceSuit_Recon_UpperBody_01_F:0 | spacesuit_recon_upperbody_01
+SpaceSuit_Recon_UpperBody_01_F_1st:0 | spacesuit_recon_upperbody_01
+SpaceSuit_Recon_UpperBody_01_M:0 | spacesuit_recon_upperbody_01
+SpaceSuit_Recon_UpperBody_01_M_1st:0 | spacesuit_recon_upperbody_01
+SpaceSuit_Recon_UpperBody_Decals_01_F:0 | spacesuit_recon_upperbody_decals_01
+SpaceSuit_Recon_UpperBody_Decals_01_M:0 | spacesuit_recon_upperbody_decals_01

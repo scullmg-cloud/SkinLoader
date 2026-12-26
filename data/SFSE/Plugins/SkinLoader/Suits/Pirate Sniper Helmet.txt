@@ -1,0 +1,21 @@
+# Pirate Sniper Helmet: which texture set goes on which part.
+# In the game: Pirate Sniper Space Helmet
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS050
+@outfit | Pirate Sniper
+PirateSet_Sniper_Helmet_M:0 | pirateset_helmets_02
+SniperHelmet_GO:0 | pirateset_helmets_02
+PirateSet_Sniper_Helmet_M:2 | pirateset_helmets_03
+SniperHelmet_GO:2 | pirateset_helmets_03
+PirateSet_Sniper_Helmet_M:4 | pirateset_helmets_04
+SniperHelmet_GO:4 | pirateset_helmets_04
+PirateSet_Sniper_Helmet_M:3 | pirateset_helmets_05
+SniperHelmet_GO:3 | pirateset_helmets_05
+PirateSet_Sniper_Helmet_M:1 | pirateset_helmets_07
+SniperHelmet_GO:1 | pirateset_helmets_07
+PirateSet_Sniper_Helmet_M:5 | piratesuitlight
+SpaceSuit_FlightCap_01_F:0 | spacesuit_ecliptic_flightcap
+SpaceSuit_FlightCap_01_M:0 | spacesuit_ecliptic_flightcap

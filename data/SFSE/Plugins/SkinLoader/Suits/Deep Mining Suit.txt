@@ -1,0 +1,24 @@
+# Deep Mining Suit: which texture set goes on which part.
+# In the game: Deimos Spacesuit, Deep Mining Spacesuit, Deepcore Spacesuit, Va'ruun Mining Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS011
+@outfit | Deep Mining
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+SSMiner_Collard_F:0 | spacesuit_miner_collar_teal
+SSMiner_Collard_M:0 | spacesuit_miner_collar_teal
+SSMiner_Sleeves_F:0 | spacesuit_miner_gloves_teal
+SSMiner_Sleeves_F_1st:0 | spacesuit_miner_gloves_teal
+SSMiner_Sleeves_M:0 | spacesuit_miner_gloves_teal
+SSMiner_Sleeves_M_1st:0 | spacesuit_miner_gloves_teal
+SSMiner_Lower_Body_F:0 | spacesuit_miner_lower_teal
+SSMiner_Lower_Body_M:0 | spacesuit_miner_lower_teal
+SSMiner_Body_F:0 | spacesuit_miner_upper_teal
+SSMiner_Body_F_1st:0 | spacesuit_miner_upper_teal
+SSMiner_Body_M:0 | spacesuit_miner_upper_teal
+SSMiner_Body_M_1st:0 | spacesuit_miner_upper_teal

@@ -1,0 +1,19 @@
+# Pirate Corsair Helmet: which texture set goes on which part.
+# In the game: Pirate Corsair Space Helmet
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS047
+@outfit | Pirate Corsair
+OfficerHelmet_GO:3 | pirateset_helmets_02
+PirateSet_Officer_Helmet_M:3 | pirateset_helmets_02
+PirateSet_Officer_Helmet_M:4 | pirateset_helmets_04
+OfficerHelmet_GO:0 | pirateset_helmets_05
+PirateSet_Officer_Helmet_M:0 | pirateset_helmets_05
+OfficerHelmet_GO:1 | pirateset_helmets_06
+PirateSet_Officer_Helmet_M:1 | pirateset_helmets_06
+OfficerHelmet_GO:2 | pirateset_helmets_08
+PirateSet_Officer_Helmet_M:2 | pirateset_helmets_08
+PirateSet_Officer_Helmet_M:10 | piratesuitlight
+PirateSet_Officer_Helmet_M:5 | piratesuitlight

@@ -1,0 +1,23 @@
+# Starborn Tenebris Suit: which texture set goes on which part.
+# In the game: Starborn Spacesuit Tenebris
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS073
+@outfit | Starborn Tenebris
+Spacesuit_Starborn_UpperBody_01_F:0 | spacesuit_starborn_01_f_upperbody
+Spacesuit_Starborn_UpperBody_01_F_1st:0 | spacesuit_starborn_01_f_upperbody
+Spacesuit_Starborn_LowerBody_01_F:0 | spacesuit_starborn_01_lowerbody
+Spacesuit_Starborn_LowerBody_01_M:0 | spacesuit_starborn_01_lowerbody
+Spacesuit_Starborn_Sleeves_01_F_1st:0 | spacesuit_starborn_01_sleeves
+Spacesuit_Starborn_Sleeves_01_F_3rd:0 | spacesuit_starborn_01_sleeves
+Spacesuit_Starborn_Sleeves_01_M_1st:0 | spacesuit_starborn_01_sleeves
+Spacesuit_Starborn_Sleeves_01_M_3rd:0 | spacesuit_starborn_01_sleeves
+Spacesuit_Starborn_UpperBody_01_M:0 | spacesuit_starborn_01_upperbody
+Spacesuit_Starborn_UpperBody_01_M_1st:0 | spacesuit_starborn_01_upperbody
+Spacesuit_Starborn_Hunter_Helmet_M:0 | spacesuit_starborn_hunter_helmet
+Spacesuit_Starborn_Hunter_Plates_F:0 | spacesuit_starborn_hunter_plates
+Spacesuit_Starborn_Hunter_Plates_F_1st:0 | spacesuit_starborn_hunter_plates
+Spacesuit_Starborn_Hunter_Plates_M:0 | spacesuit_starborn_hunter_plates
+Spacesuit_Starborn_Hunter_Plates_M_1st:0 | spacesuit_starborn_hunter_plates

@@ -1,0 +1,9 @@
+# Pirate Raiding Pack: which texture set goes on which part.
+# In the game: Pirate Raiding
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS049
+Pirate_Backpack_GO:0 | pirateset_backpacks_1
+PirateSet_Pirate_Backpack_1:0 | pirateset_backpacks_1

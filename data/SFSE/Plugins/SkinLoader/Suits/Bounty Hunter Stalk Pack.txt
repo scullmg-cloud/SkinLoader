@@ -1,0 +1,10 @@
+# Bounty Hunter Stalk Pack: which texture set goes on which part.
+# In the game: Bounty Hunter Stalk
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS003
+@outfit | Bounty Hunter
+SpaceSuit_BountyHunter_Backpack_Base_01_GO:0 | spacesuit_bountyhunter_backpack_01
+SpaceSuit_BountyHunter_Backpack_Base_01_M:0 | spacesuit_bountyhunter_backpack_01

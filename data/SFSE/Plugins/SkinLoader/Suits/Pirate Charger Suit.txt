@@ -1,0 +1,32 @@
+# Pirate Charger Suit: which texture set goes on which part.
+# In the game: Pirate Charger Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS046
+@outfit | Pirate Charger
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+PirateSet_Charger_Lower_F:2 | body_material
+PirateSet_Charger_Lower_M:2 | body_material
+PirateSet_Charger_Misc_01_F:1 | lower_body
+PirateSet_Charger_Misc_01_M:1 | lower_body
+PirateSet_Charger_Upper_1st_M:1 | lower_body
+PirateSet_Charger_Misc_02_F:3 | lower_body_material
+PirateSet_Charger_Misc_02_M:3 | lower_body_material
+PirateSet_Charger_Misc_04_F:5 | pirateset_backpacks_2
+PirateSet_Charger_Misc_04_M:5 | pirateset_backpacks_2
+PirateSet_Charger_Sleeves_1st_F:0 | sleeves_lod0
+PirateSet_Charger_Sleeves_1st_M:0 | sleeves_lod0
+PirateSet_Charger_Sleeves_3rd_F:0 | sleeves_lod0
+PirateSet_Charger_Sleeves_3rd_M:0 | sleeves_lod0
+PirateSet_Charger_Upper_1st_F:0 | upper_body
+PirateSet_Charger_Upper_1st_M:0 | upper_body
+PirateSet_Charger_Upper_F:0 | upper_body
+PirateSet_Charger_Upper_M:0 | upper_body
+PirateSet_Charger_Misc_03_F:4 | upper_body_material
+PirateSet_Charger_Misc_03_M:4 | upper_body_material
+PirateSet_Charger_Upper_1st_F:4 | upper_body_material

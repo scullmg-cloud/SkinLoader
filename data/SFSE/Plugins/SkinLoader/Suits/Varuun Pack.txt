@@ -1,0 +1,12 @@
+# Varuun Pack: which texture set goes on which part.
+# In the game: Va'ruun, Zealot Assault, Zealot, Va'ruun Assault
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS099
+@outfit | Varuun
+SpaceSuit_Varuun_Backpack_01_GO:0 | spacesuit_varuun_backpack_01
+SpaceSuit_Varuun_Backpack_01_M:0 | spacesuit_varuun_backpack_01
+Spacesuit_Varuun_Backpack_02_GO:0 | spacesuit_varuun_backpack_02
+Spacesuit_Varuun_Backpack_02_M:0 | spacesuit_varuun_backpack_02

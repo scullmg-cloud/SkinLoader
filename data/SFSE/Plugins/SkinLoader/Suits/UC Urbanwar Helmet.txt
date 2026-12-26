@@ -1,0 +1,17 @@
+# UC Urbanwar Helmet: which texture set goes on which part.
+# In the game: UC Urbanwar Space Helmet
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS091
+@outfit | UC Urbanwar
+SpaceSuit_FlightCap_01_F:0 | spacesuit_ecliptic_flightcap
+SpaceSuit_FlightCap_01_M:0 | spacesuit_ecliptic_flightcap
+UCMarine_Helmet_M:2 | spacesuit_ucmarine_decal_01
+UCMarine_Helmet_Armored_GO:1 | spacesuit_ucmarine_decal_mat
+UCMarine_HelmPlates_A_M:0 | spacesuit_ucmarine_decal_mat
+UCMarine_Helmet_Armored_GO:2 | spacesuit_ucmarine_helmet_mat
+UCMarine_Helmet_M:3 | spacesuit_ucmarine_helmet_mat
+UCMarine_Helmet_Armored_GO:3 | spacesuit_ucmarine_helmet_platings_mat
+UCMarine_HelmPlates_A_M:1 | spacesuit_ucmarine_helmet_platings_mat

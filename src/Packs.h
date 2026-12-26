@@ -156,20 +156,25 @@ namespace SL
 		return skins;
 	}
 
+	// One gun, or one piece of a spacesuit. Suits work just like guns from here on.
 	struct GunFile
 	{
-		std::string       slots;  // start of the slot records' editor IDs, such as SKLD_B05
+		std::string       slots;   // start of the slot records' editor IDs, such as SKLD_B05
+		std::string       outfit;  // for suits: the name that covers the suit, helmet and pack
 		std::vector<Part> parts;
 	};
 
-	// "gun part | texture set" lines, plus one "@slots | code" line
+	// "part | texture set" lines, plus one "@slots | code" line and, for suits,
+	// an "@outfit | name" line
 	inline GunFile ReadGunFile(const std::filesystem::path& a_file, const Log& a_warn)
 	{
 		GunFile gun;
 		ReadLines(a_file, 2, a_warn, [&](const std::vector<std::string>& a_fields) {
 			if (a_fields[0] == "@slots") {
 				gun.slots = a_fields[1];
-			} else {
+			} else if (a_fields[0] == "@outfit") {
+				gun.outfit = a_fields[1];
+			} else if (!a_fields[0].starts_with('@')) {
 				gun.parts.push_back({ a_fields[0], a_fields[1] });
 			}
 		});
@@ -196,6 +201,41 @@ namespace SL
 				if (found->second && used.insert(Lower(part.name)).second) {
 					out[channel].push_back({ part.name, texture });
 				}
+			}
+		}
+		return out;
+	}
+
+	// Turns a line for a whole outfit into one skin for each piece the pack has
+	// textures for. A line for a single piece wins over the outfit's line when
+	// both have the same skin name. Outfit names are lower case in a_outfits.
+	inline std::vector<Skin> ExpandOutfits(const std::vector<Skin>& a_skins, const std::map<std::string, std::vector<std::string>>& a_outfits,
+		const std::function<bool(const Skin&)>& a_hasTextures, const Log& a_warn)
+	{
+		std::vector<Skin> out;
+		for (const auto& skin : a_skins) {
+			const auto outfit = a_outfits.find(Lower(skin.gun));
+			if (outfit == a_outfits.end()) {
+				out.push_back(skin);
+				continue;
+			}
+			bool any = false;
+			for (const auto& piece : outfit->second) {
+				if (std::any_of(a_skins.begin(), a_skins.end(), [&](const Skin& s) {
+						return s.pack == skin.pack && SameText(s.gun, piece) && SameText(s.name, skin.name);
+					})) {
+					any = true;
+					continue;
+				}
+				auto copy = skin;
+				copy.gun = piece;
+				if (a_hasTextures(copy)) {
+					out.push_back(std::move(copy));
+					any = true;
+				}
+			}
+			if (!any) {
+				a_warn(std::format("{}: '{}' has no matching textures for any piece of {} in {}, skipped", skin.pack, skin.name, skin.gun, skin.folder));
 			}
 		}
 		return out;
@@ -286,7 +326,7 @@ namespace SL
 			{
 				std::ofstream out(temp, std::ios::trunc);
 				out << "# Skin Loader: which skin has which slot. Saved games depend on this file, so don't delete it.\n"
-					   "# gun | slot | pack | skin\n";
+					   "# gun or suit piece | slot | pack | skin\n";
 				for (const auto& row : rows) {
 					out << row.gun << " | " << row.slot << " | " << row.pack << " | " << row.name << '\n';
 				}

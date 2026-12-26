@@ -1,0 +1,32 @@
+# UC Ace Suit: which texture set goes on which part.
+# In the game: UC Ace Spacesuit, SY-920 Pilot Spacesuit, SysDef Ace Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS081
+@outfit | UC Ace
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+UCMarine_Glove_F:0 | spacesuit_ucmarine_decal_mat
+UCMarine_Glove_F_1st:0 | spacesuit_ucmarine_decal_mat
+UCMarine_Glove_M:0 | spacesuit_ucmarine_decal_mat
+UCMarine_Glove_M_1st:0 | spacesuit_ucmarine_decal_mat
+UCMarine_Glove_F:1 | spacesuit_ucmarine_hands_mat
+UCMarine_Glove_F_1st:1 | spacesuit_ucmarine_hands_mat
+UCMarine_Glove_M:1 | spacesuit_ucmarine_hands_mat
+UCMarine_Glove_M_1st:1 | spacesuit_ucmarine_hands_mat
+Spacesuit_UCPilot_UpperBody_Decals_01_F:0 | spacesuit_ucpilot_decals_01
+Spacesuit_UCPilot_UpperBody_Decals_01_M:0 | spacesuit_ucpilot_decals_01
+Spacesuit_UCPilot_LowerBody_01_F:0 | spacesuit_ucpilot_lowerbody_01
+Spacesuit_UCPilot_LowerBody_01_M:0 | spacesuit_ucpilot_lowerbody_01
+Spacesuit_UCPilot_Sleeves_01_F:0 | spacesuit_ucpilot_sleeves_01
+Spacesuit_UCPilot_Sleeves_01_F_1st:0 | spacesuit_ucpilot_sleeves_01
+Spacesuit_UCPilot_Sleeves_01_M:0 | spacesuit_ucpilot_sleeves_01
+Spacesuit_UCPilot_Sleeves_01_M_1st:0 | spacesuit_ucpilot_sleeves_01
+SpaceSuit_UCPilot_UpperBody_01_F:0 | spacesuit_ucpilot_upperbody_01
+Spacesuit_UCPilot_UpperBody_01_F_1st:0 | spacesuit_ucpilot_upperbody_01
+Spacesuit_UCPilot_UpperBody_01_M:0 | spacesuit_ucpilot_upperbody_01
+Spacesuit_UCPilot_UpperBody_01_M_1st:0 | spacesuit_ucpilot_upperbody_01

@@ -1,0 +1,22 @@
+# Star Roamer Suit: which texture set goes on which part.
+# In the game: Star Roamer Spacesuit, Experimental Nishina Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS064
+@outfit | Star Roamer
+Gloves:0 | basegloves
+Gloves_F:0 | basegloves
+Gloves_F_LOD1:0 | basegloves
+Gloves_LOD1:0 | basegloves
+SpaceSuit_SpaceTrucker_LowerBody_F:0 | spacesuit_spacetrucker_lowerbody
+Spacesuit_SpaceTrucker_LowerBody_M:0 | spacesuit_spacetrucker_lowerbody
+SpaceSuit_SpaceTrucker_Sleeves_1st_F:0 | spacesuit_spacetrucker_sleeves
+Spacesuit_SpaceTrucker_Sleeves_1st_M:0 | spacesuit_spacetrucker_sleeves
+SpaceSuit_SpaceTrucker_Sleeves_3rd_F:0 | spacesuit_spacetrucker_sleeves
+Spacesuit_SpaceTrucker_Sleeves_3rd_M:0 | spacesuit_spacetrucker_sleeves
+SpaceSuit_SpaceTrucker_UpperBody_1st_F:0 | spacesuit_spacetrucker_upperbody
+Spacesuit_SpaceTrucker_UpperBody_1st_M:0 | spacesuit_spacetrucker_upperbody
+SpaceSuit_SpaceTrucker_UpperBody_F:0 | spacesuit_spacetrucker_upperbody
+Spacesuit_SpaceTrucker_UpperBody_M:0 | spacesuit_spacetrucker_upperbody

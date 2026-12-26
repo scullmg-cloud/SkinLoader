@@ -1,0 +1,18 @@
+# Ground Crew Suit: which texture set goes on which part.
+# In the game: Ground Crew Spacesuit
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS026
+@outfit | Ground Crew
+SpaceSuit_GroundCrew_01_Lowerbody_F:2 | spacesuit_groundcrew_lowerbody
+SpaceSuit_GroundCrew_01_Lowerbody_M:2 | spacesuit_groundcrew_lowerbody
+SpaceSuit_GroundCrew_01_Sleeves_F_1st:1 | spacesuit_groundcrew_sleeves
+SpaceSuit_GroundCrew_01_Sleeves_F_3rd:1 | spacesuit_groundcrew_sleeves
+SpaceSuit_GroundCrew_01_Sleeves_M_1st:1 | spacesuit_groundcrew_sleeves
+SpaceSuit_GroundCrew_01_Sleeves_M_3rd:1 | spacesuit_groundcrew_sleeves
+SpaceSuit_GroundCrew_01_Upperbody_F:0 | spacesuit_groundcrew_upperbody
+SpaceSuit_GroundCrew_01_Upperbody_F_1st:0 | spacesuit_groundcrew_upperbody
+SpaceSuit_GroundCrew_01_Upperbody_M:0 | spacesuit_groundcrew_upperbody
+SpaceSuit_GroundCrew_01_Upperbody_M_1st:0 | spacesuit_groundcrew_upperbody

@@ -1,0 +1,10 @@
+# Ecliptic Pack: which texture set goes on which part.
+# In the game: Ecliptic
+# part | texture set
+# A texture set is the start of a file name: upperbody means upperbody_color.dds, upperbody_normal.dds,
+# upperbody_metal.dds, upperbody_rough.dds, upperbody_opacity.dds and upperbody_emissive.dds.
+# The @ lines are for the plugin. Leave them as they are.
+@slots | SKLD_BS019
+@outfit | Ecliptic
+SpaceSuit_Ecliptic_Backpack_GO:0 | spacesuit_ecliptic_backpack
+SpaceSuit_Ecliptic_Backpack_M:0 | spacesuit_ecliptic_backpack
